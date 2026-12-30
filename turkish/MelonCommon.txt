@@ -1,0 +1,7 @@
+ComputerNum1|Yoldaş 1
+ComputerNum2|Yoldaş 2
+ComputerNum3|Yoldaş 3
+ComputerNum4|Yoldaş 4
+DialogYes|Evet
+DialogNo|Hayır
+DialogOK|Tamam

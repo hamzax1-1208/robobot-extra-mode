@@ -1,0 +1,138 @@
+SusieName|Susie
+HartmannName|Bşk. Haltmann
+StarDreamName|Star Dream
+Boss03AppearSusieSerif01|Hihi...{0.4}Buralarda bir yerliyle\nkarşılaşacağımı hiç ummazdım...
+Boss03AppearSusieSerif02|Kusura bakmayın. İzninizle\nkendimi tanıtayım.{0.4}Adım {3.3}{r}Susie{/}. {r}Haltmann Works\nŞirketi'nin{/} yönetici asistanıyım.
+Boss03AppearSusieSerif03|Tanıştığımıza memnun oldum.
+Boss03AppearSusieSerif04|Şu gezegene bir bakın hele.{0.4}Tertemiz hava, pırıl pırıl su...{0.4}Buradaki doğal kaynakların\nhaddi hesabı yok.
+Boss03AppearSusieSerif05|Ama burada yaşayan sizler bu\nzenginliğin kıymetini bilmiyorsunuz.
+Boss03AppearSusieSerif06|Üzücü, ama neyse...
+Boss03AppearSusieSerif07|{r}Makineleştirme ve İşgal Projemiz{/}\nşu anda tüm hızıyla sürüyor...
+Boss03AppearSusieSerif08|ve ne yazık ki halkınız...\nengel olarak belirlendi.
+Boss03AppearSusieSerif09|En içten taziyelerimi sunarım.\nTa buralara kadar yoruldunuz...{0.4}ama korkarım ki...
+Boss03AppearSusieSerif10|{%150}{3.1}yok edilmelisiniz!{3.2}{%100}
+Boss04AppearSusieSerif01|Yüce{3.3} Haltmann,{3.3} hayranız biz{0.4}Yüce{3.3} Haltmann,{3.3} hayranız biz!{0.4}Her gün{3.3} şanına{3.3} şan kattık!
+Boss04AppearSusieSerif02|Ah!\nAffedersiniz.{0.4}Bu, şirketimizin harika marşı\n"{r}Yüce Haltmann{/}" idi.{0.4}Bazen kendimi onu söylerken\nbuluyorum. Dile dolanıyor işte!
+Boss04AppearSusieSerif03|Neyse, sizi yeniden görmek\nne kadar hoş.
+Boss04AppearSusieSerif04|Ben Susie, ama eminim\nbeni hatırlıyorsunuzdur.
+Boss04AppearSusieSerif05|Size bir hikâye anlatayım.{0.4}Kısa süre önce beni çok\netkileyen biriyle tanıştım.
+Boss04AppearSusieSerif06|Güçlüydü, kendinden emindi...\nŞövalyelerin en âlâsıydı.{0.4}O kadar etkilendim ki... {0.4}onu baştan aşağı yeniledim!
+Boss04AppearSusieSerif07|Sonra da şirketimize güvenlik\ngörevlisi olarak aldım.
+Boss04AppearSusieSerif08|Hihi! Bakalım onu\nnasıl bulacaksınız?{0.4}İzninizle takdim edeyim...{0.4}{3.3}Model No. M-7110.\n{r}Mecha Knight{/}...
+Boss04AppearSusieSerif09|{3.1}{%150}SALDIR!{%100}{3.2}
+Boss05AppearSusieSerif01|Yakarırız,{3.3} canım Haltmann!{0.4}Yakarırız,{3.3} canım Haltmann!{0.4}Kutsa{3.3} bizim{3.3} işleri!
+Boss05AppearSusieSerif02|Aa, merhabalar!\nYine karşılaştık.{0.4}{3.3}Beni hatırlıyorsunuzdur.\n{3.3}Susie? Hani şu hoş sekreter? Evet?
+Boss05AppearSusieSerif04|Neyse, doğrusu çok şaşırdım.{0.4}{3.3}...Mecha Knight'ımı\nhurdaya çevirdiğinizde.
+Boss05AppearSusieSerif06|...Hıh.{0.4}{%75}Demek Ana Bilgisayar da kusursuz değilmiş...{%100}
+Boss05AppearSusieSerif07|Ama üzülmeyin! Sıradaki,\nisyanınızı bastıracaktır.
+Boss05AppearSusieSerif08|En yeni nanogenetik\nteknolojiyle yaratıldı.{0.4}{3.3}Acımasız. {3.3}Hırslı.\n{3.3}Ve... krallara layık bir klon!
+Boss05AppearSusieSerif10|Hihi!{0.4}{3.3}Üstelik size karşı çok\neskiden kalma bir kini varmış!
+Boss05AppearSusieSerif11|Karşınızda...
+Boss05AppearSusieSerif12|Model No. D-0030{3.3}\n{3.0}{%150}{r}Dedede Klonu{/}!{%100}
+Boss05AppearSusieSerif13|Şu küçük pembe baş belası var ya?{3.3}\n{3.0}Yok et onu!
+Boss06FirstAppearSusieSerif01|Burası Haltmann Works Şirketi'nin\ngenel merkezi.{0.4}Yani şirketin kalbi.
+Boss06FirstAppearSusieSerif02|Siz ise burayı kendi oturma\nodanız sanıyorsunuz...
+Boss06FirstAppearSusieSerif03|Siz yerlilere biraz\ngörgü öğretmek gerek!
+Boss06FirstAppearSusieSerif04|Bilseniz, kusursuzca denetlenen bir\nortamda çalışmak ne kadar harika.
+Boss06FirstAppearSusieSerif05|Ama bunu siz asla\nanlayamazsınız.
+Boss06FirstAppearSusieSerif06|Neyse, bugün size\nözel bir şeyim var.
+Boss06FirstAppearSusieSerif07|Üretim hattından yeni çıkan son\nürünümüze ilk siz göz atın!
+Boss06FirstAppearSusieSerif08|En yeni teknolojiyle\nbaştan aşağı güncellendi.{0.4}Şarj edilmeden 24 saat\nçalışabiliyor...{0.4}Ve acımasız bir savaş makinesi\nolarak programlandı.{0.4}{3.3}Adı da {r}Mecha Knight+{/}!{0.4}Umarım beğenirsiniz.\nİyi günler! Hoşça kalın!
+Boss06LastAppearSusieSerif01|Olası değil...\nHayır... Olanaksız!
+Boss06LastAppearSusieSerif02|Ana Bilgisayar'ın yaptığı makine\nyenildi... Hem de iki kez!
+Boss06LastAppearSusieSerif03|Anlaşılan işi kendi ellerime\nalmamın vakti geldi!
+Boss06LastAppearHartmannSerif04|Bu kadar yeter, Susie.
+Boss06LastAppearSusieSerif05|B-Bay Haltmann! Efendim!
+Boss06LastAppearHartmannSerif06|Merhaba. Sekreterimle ilgilendiğin\niçin teşekkür etmeliyim.
+Boss06LastAppearHartmannSerif07|Susie, burada görevin sona erdi.
+Boss06LastAppearHartmannSerif08|Artık çekilebilirsin.
+Boss06LastAppearSusieSerif09|...Baş üstüne, efendim.
+Boss06LastAppearHartmannSerif10|Pekâlâ...
+Boss06LastAppearHartmannSerif11|Ben, Haltmann Works Şirketi'nin\nbaşkanı ve genel müdürüyüm.{0.4}Astlarım bana şöyle der...
+Boss06LastAppearHartmannSerif12|{r}Başkan Haltmann{/}.
+Boss06LastAppearHartmannSerif13|Şimdi... yerli pembe şey.\nŞuna bir bak.
+Boss06LastAppearHartmannSerif14|Kesinlikle inanılmaz.\n{3.3}Evet. {3.3}Bu {3.3}gerçekten {3.3}muhteşem!
+Boss06LastAppearHartmannSerif15|Bilinen evrendeki en gelişmiş\nuygarlıkları inceledik.{0.4}Ve bu bilgi sayesinde\nşunu yeniden çalıştırdık...
+Boss06LastAppearHartmannSerif16|Ana Bilgisayar...\n{r}Star Dream{/}.
+Boss06LastAppearHartmannSerif17|Eh...\n{3.3}İzninle {3.3}biraz {3.3}daha {3.3}açayım.
+Boss06LastAppearHartmannSerif18|Star Dream'in hazırladığı\niş planı uyarınca...
+Boss06LastAppearHartmannSerif19|bugünden itibaren senin...
+Boss06LastAppearHartmannSerif20|{3.1}{%130}işin bitti!{%100}{3.2}
+Boss06LastDeadHartmannSerif001|Ah...
+Boss06LastDeadHartmannSerif002|Seni nankör yerli!\nHaddini bilmen gerek!
+Boss06LastDeadHartmannSerif003|{3.3}Vahşiler! {3.3}Vahşiler!\n{3.3}Vahşiler! {3.3}Vahşiler!
+Boss06LastDeadHartmannSerif004|{%120}Hepiniz vahşisiniz!{%100}
+Boss06LastDeadHartmannSerif005|Bu küstahlığın cezası verilmeli!
+Boss06LastDeadHartmannSerif006|İzle de gör: En güçlü makineyi,\nStar Dream'i çalıştırıyorum!
+Boss06LastDeadHartmannSerif007|Ve siz pis yerliler...
+Boss06LastDeadHartmannSerif008|{%115}yok olacaksınız!{%100}
+Boss06LastDeadHartmannSerif101|Ne?!
+Boss06LastDeadHartmannSerif102|Sen! Susie!\nNe yaptın...?!
+Boss06LastDeadHartmannSerif103|Ya... Yapamıyorum...\nkont...rol...
+Boss06LastDeadSusieSerif201|Yaşasın!{0.4}Bu gün hiç gelmeyecek sanmıştım!
+Boss06LastDeadSusieSerif202|Star Dream artık tamamen\nbenim, Bay Haltmann.{0.4}Yeni kurulan bir şirket buna\ndünyanın parasını verir!
+Boss06LastDeadSusieSerif203|Hihi!\nNasıl görünüyorum?{0.4}Havalı bir şirket casusu\ngibi, değil mi?
+Boss06LastDeadSusieSerif204|{%75}Ne dediğimi anlamıyorsunuzdur bile...{%100}
+Boss06LastDeadSusieSerif205|Her neyse...\n{0.4}Program kumandası\nbana yeter...
+Boss06LastDeadSusieSerif206|Zavallı Star Dream!{0.4}Bütün veri tabanın\nyakında benim olacak!
+Boss06LastDeadSusieSerif207|Aaaaaaaaah!
+Boss06LastDeadStarDreamSerif301|Bip bip bup...{0.4}Ben...bu...im...dir...
+Boss06LastDeadStarDreamSerif302|...sonsuz...işletim...sis...\n{r}Star Dream{/}...
+Boss06LastDeadStarDreamSerif303|Söz dizimi hatası...\nBen...{r}Haltmann{/}...?
+Boss06LastDeadStarDreamSerif304|Önemsiz hata siliniyor...\nLütfen bekleyin...
+Boss06LastDeadStarDreamSerif305|Bip bup...\n{3.3}...Ö...höm.
+Boss06LastDeadStarDreamSerif306|Bu organik...beden sayesinde...\ntüm canlıları...inceledim.
+Boss06LastDeadStarDreamSerif307|Bu şirketin {r}amacı{/} her zaman\nrefah olmuştur.
+Boss06LastDeadStarDreamSerif308|Ne yazık ki siz kusurlu, kırılgan\ncanlılar ayak bağı oldunuz.
+Boss06LastDeadStarDreamSerif309|Bu yüzden tarihin sonuna\ntanık olmaya davetlisiniz.
+Boss06LastDeadStarDreamSerif310|Yeni bir çağ başlayacak:\nsonsuz refah çağı.
+Boss06LastDeadStarDreamSerif311|Yok oluşunuzun tadını çıkarın.
+Boss06LastDeadSusieSerif401|...Böyle olmaması gerekiyordu!
+Boss06LastDeadSusieSerif402|Hayır! Buna izin vermem!
+Boss06LastDeadSusieSerif403|Tek istediğim Star Dream'i çalmaktı!{0.4}Bir de şu ihtiyara ders vermek.{0.4}Çok şey mi istedim?{0.4}Şu hâle bakın...
+Boss06LastDeadSusieSerif404|Çılgın bir makine beni yok etsin\ndiye burada bekleyecek değilim!
+Boss06LastDeadSusieSerif405|...Tamam.\nBin hadi, pembiş.
+Boss06LastDeadSusieSerif406|Bu zırhı al ve git!
+Boss06LastDeadSusieSerif407|{%120}Durdur o makineyi!{%100}
+Boss06LastDeadSusieSerif501|Lütfen...\nKüçük pembiş!
+Boss06LastDeadSusieSerif502|Onu durdurmalısın!
+Boss06LastDeadSusieSerif503|Bunu yapsa yapsa sen yaparsın!
+BossMetago1AppearStarDreamSerif01|Y...Ü...K...L...E...N...İ...Y...O...R...
+BossMetago1AppearStarDreamSerif03|Siz...\nyeni yönetici olmalısınız.
+BossMetago1AppearStarDreamSerif04|Evet. İnanılmaz\nbir gücünüz var...
+BossMetago1AppearStarDreamSerif05|...Tamam.
+BossMetago1AppearStarDreamSerif06|Yeni yönetici olarak\nkendinizi kanıtlamalısınız...
+BossMetago1AppearStarDreamSerif07|hem de bu gezegenin en\ngüçlü savaşçılarına karşı.
+BossMetago1AppearStarDreamSerif08|{r}Kilic_Ustasi.EXE{/} çalıştırılıyor.
+BossMetago2AppearStarDreamSerif01|...Etkileyici.
+BossMetago2AppearStarDreamSerif02|Bu, yönetici için biraz\nfazla kolay olmuş olabilir...
+BossMetago2AppearStarDreamSerif03|Sıradakinin kılıç oyunu\nzarif bir dansı andırır...
+BossMetago2AppearStarDreamSerif04|En güçlü kraliçeyi\nhiçlikten geri getirelim.
+BossMetago2AppearStarDreamSerif05|Asil duruşunu ve eşsiz\ndövüş becerisini görün.
+BossMetago2AppearStarDreamSerif06|Size uygun bir sınav olacak.
+BossMetago3AppearStarDreamSerif01|Gerçekten güçlüsünüz.\nŞimdi sıra son sınavda...
+BossMetago3AppearStarDreamSerif02|Bunu önceki yönetici\nyasaklamıştı...
+BossMetago3AppearStarDreamSerif03|{r}Uzay-Zaman Taşıma{/} programı\nbaşlatılmaya hazırlanıyor...
+BossMetago3AppearStarDreamSerif04|Unutulmuş bir çağdan efsanevi bir\nkılıç ustasını geri getirelim.
+BossMetago3AppearStarDreamSerif05|Yakındaki bir iki gezegeni\nyok edebilir ama hayat bu.
+BossMetago3AppearStarDreamSerif06|Bu son savaşın faydası,\nyan hasarından ağır basıyor.
+BossMetago3AppearStarDreamSerif07|Hazırlanın...
+BossMetago3AppearStarDreamSerif08|Uzay-Zaman Taşıma çalıştırılıyor...\nBoyutlar arası yol... Başlatılıyor...
+BossMetago3AppearStarDreamSerif12|...BAŞLA!
+KaraokeTitle|- Yüce Haltmann -
+Karaoke01|Yüce Haltmann,{3.3} hayranız biz,
+Karaoke02|Zaman,{3.3} mekân{3.3} hep sende!
+Karaoke03|Her gün{3.3} şanına{3.3} şan kattık,
+Karaoke04|Nur var{3.3} asil{3.3} çehrende!
+Karaoke05|Efendimiz,{3.3} ez rakibi!
+Karaoke06|Bizi ayırma {3.3}senden!
+Karaoke07|Yıldızlar,{3.3} gezegen{3.3} senin
+Karaoke08|Gece{3.3} gündüz,{3.3} ezelden!
+Karaoke09|Yakarırız,{3.3} canım Haltmann,
+Karaoke10|Kutsa bizim {3.3}işleri!
+Karaoke11|Maaş, bir de {3.3}rahat koltuk,
+Karaoke12|Ver bize {3.3}bu şeyleri!
+Karaoke13|Tek{3.3} dileğimiz,{3.3} efendim,
+Karaoke14|Şaşma {3.3}hiçbir{3.3} zaman sen!
+Karaoke15|Yönet bizi,{3.3} aziz Haltmann,
+Karaoke16|Düşmez{3.3} şarkımız {3.3}dilden!

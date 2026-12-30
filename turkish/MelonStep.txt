@@ -1,0 +1,31 @@
+LivePinch|{2.2} zor durumda!
+LiveDeath|{2.2} yere serildi!
+LiveRevive|{2.2} canlandırıldı.
+LiveRecovery|{2.2} yemek verdi, iyileştin!
+LiveEnemyAppear|{2.2} ortaya çıktı!
+LiveEnemyAnger|{2.2} öfkelendi!
+LiveEliminate|Yenmenize az kaldı!
+LiveDefeat|Takımın bozguna uğradı...
+LiveRunaway|{2.2} kaçtı...
+LiveAttack|{2.2} saldırdı!
+LiveHealingArea|{2.2} Şifa Alanı açtı!
+LiveWaveShot|{2.2} Zaman Işını kullandı!
+LiveTimeStop|{2.2} zamanı durdurdu!
+LiveLithographAppear|{2.1}. Güç Tableti ortaya çıktı!
+LiveLithographLost|Bir Güç Tableti kaybettin...
+LiveLithographEverything|Tüm Güç Tabletlerini topladın!
+LiveMeteorSmash|Takım Meteoru büyük hasar verdi!
+QTEProdText|Tam ortada durdur!
+QTECountDownText|Süre: 
+QTEResultText01|Kusursuz!
+QTEResultText02|Harika!
+QTEResultText03|İyi!
+QTEResultText04|Eh işte...
+QTEResultText05|Olmadı...
+TipsGameOverLevelUpHeaderText|Çok mu zor? Seviye atla!
+TipsGameOverLevelUpBodyText|Bir görev çok zorsa daha kolay\ngörevlerle {y}seviyeni yükselt{/}!
+TipsGameOverJobBalanceHeaderText|Denge çok önemli!
+TipsGameOverJobBalanceBodyText|Takımındaki {y}rol dengesini {/}düşün.\nDestek gücü de en az saldırı\ngücü kadar önemlidir!
+TipsGameOverGuardHeaderText|Savunmayı dene!
+TipsGameOverGuardBodyText|Kaçması zor saldırılara karşı\n{1.4}/{1.5} ile {y}savunma{/} yap!
+NetQuestCancelText|Görevi Bitir

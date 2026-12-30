@@ -1,0 +1,16 @@
+# your copy of the game, everything made from it, and songs stay on your computer
+/game/*
+!/game/README.md
+/mod/
+/work/
+/songs/*
+!/songs/README.md
+*.cci
+*.3ds
+*.cxi
+*.cia
+*.app
+*.zcci
+*.zcxi
+*.bcstm
+__pycache__/

@@ -1,0 +1,3 @@
+# The other texts of this file are leftovers of an older game (Triple Deluxe) and are never shown.
+*|=
+TextSkip|GEÇ

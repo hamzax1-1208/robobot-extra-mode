@@ -1,0 +1,51 @@
+FileDeleteDialogMainText1|{o}Dosya {2.0}{/} silinsin mi?
+FileDeleteDialogYesBtn1|Evet
+FileDeleteDialogNoBtn1|Hayır
+FileDeleteDialogMainText2|{%95}{o}Gerçekten emin misin?{/}{%100}
+FileDeleteDialogYesBtn2|Evet, sil.
+FileDeleteDialogNoBtn2|Hayır, silme.
+FileDeleteDialogMainText3|{%85}Bu işlem geri alınamaz.{%100}
+FileDeleteDialogWarningText3|{%87}Pişman olmaz mısın?{%100}
+FileDeleteDialogYesBtn3|{R}Pişman olmam!{/}
+FileDeleteDialogNoBtn3|Silme!
+AmiiboTutorialWindowTitleP1|Bir amiibo çek, yetenek kazan!
+AmiiboTutorialWindowTextP1|{o}amiibo {/}ile {o}yetenek\nkopyala{/}! Evet, Kirby bir\namiiboyu {o}içine çekebilir{/}!
+AmiiboTutorialWindowTitleP2|amiibo düğmesine dokun!
+AmiiboTutorialWindowTextP2|{o}amiibo simgesine {/}{o}dokun{/},\nsonra içine çekmek için\nbir amiibo okut!
+AmiiboTutorialWindowTitleP3|Türlü türlü amiibo çek!
+AmiiboTutorialWindowTextP3|amiibon sana {o}özel bir\nyetenek{/} ya da {o}iyileştirici\nbir eşya{/} verebilir!
+BackBtnText|Geri
+ConfettiTitleText|Kirby 3D Rumble
+MelonTitleText|Team Kirby Clash
+ArenaOpenText|Zafer üstüne zafer!\n{r}Arena{/} artık açık!
+ArenaExtraOpenText|Asıl usta sen ol!\n{r}Gerçek Arena{/}\nartık açık!
+MetaGoOpenText|Klasik mod geri döndü!\n{r}Meta Knightmare Returns \n{/}artık açık!
+TheaterRoomOpenText|Filmleri yeniden izle!\n{r}Sinema{/} artık açık.
+SoundRoomOpenText|Sevdiğin parçalar elinin\naltında! {r}Müzik Kutusu\n{/}artık açık.
+StreetPassAnnounceText1_1|{r}StreetPass{/}, Arena'da ve\nMeta Knightmare Returns'te\nkullanılabilir.
+StreetPassAnnounceText1_2|{r}StreetPass{/} ile {r}süre\nkayıtlarını {/}başkalarıyla\n{r}paylaş{/}!
+StreetPassAnnounceText2_1|Gerçek Arena'daki {r}sürelerini\n{/}{r}StreetPass {/}ile başka\noyuncularla {r}paylaşabilirsin{/}.
+CompleteAnnounceText1|{r}Tüm filmler {/}artık\nSinema'da izlenebilir!
+CompleteAnnounceText2|Yetenek Test Alanı'nda\nbir {r}UFO {/}belirdi! Hadi,\nyeteneğini {r}kopyala{/}!
+ShopBtnParufeTitleText|Kirby:\nTriple Deluxe
+ShopBtnPizzaTitleText|Kirby\nFighters Deluxe
+ShopBtnDropTitleText|Dedede's Drum\nDash Deluxe
+ShopConfirmDialogParufe|Oyundan çıkıp Nintendo\neShop'taki {r}Kirby: Triple\nDeluxe{/} sayfasına gidilsin mi?
+ShopConfirmDialogPizza|Oyundan çıkıp Nintendo\neShop'taki {r}Kirby Fighters\nDeluxe{/} sayfasına gidilsin mi?
+ShopConfirmDialogDrop|{r}Dedede's Drum Dash Deluxe{/}\niçin oyundan çıkıp Nintendo\neShop sayfasına gidilsin mi?
+ShopAlertNoEShopDialog|{r}Nintendo eShop\nyüklü değil.{/}
+ShopTitleTextParufe|Kirby: Triple Deluxe
+ShopTitleTextPizza|Kirby Fighters Deluxe
+ShopTitleTextDrop|Dedede's Drum Dash Deluxe
+ShopExplanationDialogText|Buradan {r}Nintendo eShop'a\n{/}gidip diğer Kirby\noyunlarına bakabilirsin.
+OptionShopBtnText|{%95}Diğer Oyunlar{%100}
+OptionFileDeleteBtnText|{%95}Veri Sil{%100}
+OptionEManualBtnText|{%95}Kılavuz{%100}
+OptionHeaderText|{%87}Seçenekler{%100}
+ShopHeaderText|Diğer Oyunlar
+ConnectionConfigTitleText|Ağ ayarlarını değiştir.
+ConnectionConfigStreetPassBtnText|StreetPass
+ConnectionConfigPlayReportBtnText|Veri Gönderme
+PlayReportDialogConfirmText|{%65}Oyunla ilgili bilgilerini Nintendo ile\npaylaşarak gelecekteki ürün ve\nhizmetlerin geliştirilmesine yardımcı\nolabilirsin. Oyun bilgilerin Nintendo\nile paylaşılsın mı?{%100}
+PlayReportDialogCancelText|Oyun bilgisi gönderimi\ndurdurulsun mu?
+FileDeletedDialogText|Veriler silindi.

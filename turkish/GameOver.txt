@@ -1,0 +1,4 @@
+ContinueButton|Devam Et
+ExitButton|Çık
+ExitConfirmText|{r}Oyun bitirilip {/}menüye\ndönülsün mü?
+ExitConfirmTextMetaGo|{r}Oyun bitirilip {/}başlık\nekranına dönülsün mü?

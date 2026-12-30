@@ -1,0 +1,73 @@
+HeaderMelonRightDir|{%80}Sağa bakarken{%100}
+HeaderMelonLv1|Görev 1
+HeaderMelonLv2|Görev 2
+HeaderMelonLv3|Görev 3
+HeaderMelonLv4|Görev 4
+HeaderMelonLv5|Görev 5
+HeaderMelonLv6|Görev EX
+HeaderMelonSingle|Kontroller
+DialogExitMelon|{r}Oyundan çıkıp{/} görev\nseçimine dönülsün mü?
+DialogRetryMelon|Görev yeniden başlasın mı?
+CloseMelonButtonTitle|Kapat
+ExitMelonButtonTitle|Çık
+RetryMelonButtonTitle|Yeniden
+AblMelonSwordTitle1|Kılıç Ustası 1
+AblMelonSwordTitle2|Kılıç Ustası 2
+AblMelonSwordTitle3|Kılıç Ustası 3
+AblMelonSwordTitle4|Kılıç Ustası 4
+AblMelonHammerTitle1|Çekiç Lordu 1
+AblMelonHammerTitle2|Çekiç Lordu 2
+AblMelonBeamTitle1|Işın Büyücüsü 1
+AblMelonBeamTitle2|Işın Büyücüsü 2
+AblMelonDoctorTitle1|Dr. Şifacı 1
+AblMelonDoctorTitle2|Dr. Şifacı 2
+AblMelonDoctorTitle3|Dr. Şifacı 3
+AblMelonSwordNormal|Tepeden Kesik
+AblMelonSwordComboAttack|Seri Kılıç Saldırısı
+AblMelonSwordDril|Delici Saplama
+AblMelonSwordDash|Dönen Kılıç
+AblMelonSwordChopping|Kes ve Sapla
+AblMelonSwordChoppingUnder|Şapka Saplaması
+AblMelonSwordUnder|Aşağı Saplama
+AblMelonSwordUpper|Yukarı Kesik
+AblMelonSwordMeteoend|Kılıç Dalışı
+AblMelonSwordRoll|Dönen Kesik
+AblMelonSwordTornade|Hortum Kesiği
+AblMelonSwordSkyCharge|Gök Enerjisi Kılıcı
+AblMelonSwordHeroBarrier|Kahraman Kalkanı
+AblMelonSwordSpell|Diriltme Büyüsü
+AblMelonSwordComboAttackBtn|Tepeden Kesik\nsonrası {1.1}
+AblMelonSwordDrilBtn|Koşarken {1.1}
+AblMelonSwordDashBtn|Havada koşarken {1.1}
+AblMelonSwordChoppingBtn|Havada {1.1}
+AblMelonSwordChoppingUnderBtn|Kes ve Sapla sonrası\nhavada {1.7} + {1.1}
+AblMelonSwordUnderBtn|Havada {1.7} + {1.1}
+AblMelonSwordMeteoendBtn|Yukarı Kesik ile\nyükselirken {1.7} + {1.1}
+AblMelonSwordRollBtn|{1.1} basılı tut,\nsonra bırak
+AblMelonSwordTornadeBtn|{1.1} basılı tut,\n{1.6} ile bırak
+AblMelonSwordSkyChargeBtn|{1.6} basılıyken\n{1.1} basılı tut
+AblMelonSwordSpellBtn|Düşen arkadaşın\nyanında {1.3}
+AblMelonDoctorBoundCrystal|Zıplayan Mücevher
+AblMelonDoctorLabo|Laboratuvar
+AblMelonDoctorKeepLabo|Araştırma Deposu
+AblMelonDoctorSpray|İlaç Püskürtme
+AblMelonDoctorSpin|Bandaj Dönüşü
+AblMelonDoctorCrystalPot|Mücevherci
+AblMelonDoctorImpact|Kitap Darbesi
+AblMelonDoctorHealing|Şifa Alanı
+AblMelonDoctorBoundCrystalBtn|{1.1} bas ve bırak
+AblMelonDoctorLaboBtn|{1.7} + {1.1} iyice uzun\nbasılı tut ve bırak
+AblMelonDoctorKeepLaboBtn|Laboratuvarda\n{1.0}/Savun
+AblMelonDoctorSpinBtn|Havada koşarken\n{1.1} bırak
+AblMelonDoctorCrystalPotBtn|Havada koşarken\n{1.1} basılı tut
+AblMelonHammerNormal|Çekiç
+AblMelonHammerGiantSwing|Çekiç Savur
+AblMelonHammerRoll|Dev Savuruş
+AblMelonHammerRoolHyper|{%96}Ultra Dev Savuruş{%100}
+AblMelonHammerUnder|Çekiç Çevir
+AblMelonHammerFire|Alev Çekici
+AblMelonHammerFireBtn|{1.6} + {1.1} bırak
+AblMelonBeamWhip|Işın Kırbacı
+AblMelonBeamCicle|Işın Çemberi
+AblMelonBeamMachinegun|Seri Işın Atışı
+AblMelonBeamTime|Zaman Işını

@@ -1,0 +1,654 @@
+HeaderLv1|Yamalı Ovalar
+HeaderLv2|Çözünürlük Yolu
+HeaderLv3|Aşırı Yük Okyanusu
+HeaderLv4|Gigabayt Toprakları
+HeaderLv5|Ritim Rotası
+HeaderLv6|Erişim Gemisi
+HeaderLv7|Programdaki Zihin
+HeaderStage1|Bölüm 1
+HeaderStage2|Bölüm 2
+HeaderStage3|Bölüm 3
+HeaderStage4|Bölüm 4
+HeaderStage5|Bölüm 5
+HeaderStage6|Bölüm 6
+HeaderStage7|Bölüm 7
+HeaderStage8|Bölüm 8
+HeaderMetaGoLv1|{%90}Meta Knightmare Returns Sv1{%100}
+HeaderMetaGoLv2|{%90}Meta Knightmare Returns Sv2{%100}
+HeaderMetaGoLv3|{%90}Meta Knightmare Returns Sv3{%100}
+HeaderMetaGoLv4|{%90}Meta Knightmare Returns Sv4{%100}
+HeaderMetaGoLv5|{%90}Meta Knightmare Returns Sv5{%100}
+HeaderMetaGoLv6|{%90}Meta Knightmare Returns Sv6{%100}
+HeaderAbilityRoom|Yetenek Test Alanı
+HeaderRightDir|{%80}Sağa bakarken{%100}
+DialogExitStage|{%93}Bulduğun Kod Küpleri ve\nçıkartmalar {r}kaydedilmeyecek{/}.\nBölümden çıkmak istediğine\nemin misin?{%100}
+DialogExitWMap|{r}Oyun bitirilip {/}menüye\ndönülsün mü?
+DialogExitArena|{r}Oyun bitirilip {/}başlık\nekranına dönülsün mü?
+DialogExitAbilityRoom|Haritaya dönülsün mü?
+CloseButtonTitle|Kapat
+ExitStageButtonTitle|{%85}Bölümden\nÇık{%100}
+ExitLvMapButtonTitle|Dünya\nHaritası
+ExitWMapButtonTitle|Mod\nSeçimi
+ExitArenaButtonTitle|Başlık
+AblNormalTitle*|Kirby Hakkında
+AblNormalInfo|{%85}{o}Kirby{/}, Popstar gezegeninden\ngelen {o}yuvarlak{/}, {o}pembe{/} bir canlıdır.\n{o}Sonsuz bir güce {/}sahiptir ve içine\nçektiği düşmanların yeteneklerini\n{o}kopyalayabilir{/}.{%100}
+AblNormalInfoArena|{%85}{o}Kirby{/}, düşmanları içine çekip\nyıldız püskürten {o}yuvarlak{/}, {o}pembe{/}\nbir canlıdır. {1.4}  ya da {1.5}  ile savun.\n{o}Yardım Yıldızı{/} için {1.3}  ya da alt\nekrandaki simge.{%100}
+AblNormalWaterTitle*|{%90}Yüzme Kontrolleri{%100}
+AblNormalWaterInfo|{%95}{o}Su altında {/}bazı hareketler\nkısıtlıdır ama {o}bazı yetenekler\n{/}yine de kullanılabilir. Mesela\n{o}su püskürterek {/}saldırabilirsin.{%100}
+AblIceTitle*|Buz
+AblIceInfo|{%90}{o}Buz {%90}Nefesi{%90}{/} ile {o}düşmanları dondur{/}!\n{o}Buz Pateni{/} ile de yerde zarifçe\nkayabilirsin.{%100}
+AblWhipTitle*|Kırbaç
+AblWhipInfo|{%85}Bu maceracı Kopya Yeteneği, havalı\nbir şapka ve {o}şimşek gibi şaklayan{/}\nbir kırbaçla gelir. Düşmanları ve\neşyaları {o}bir anda {/}sana {o}çeker{/}!{%100}
+AblEsperTitle*|ESP
+AblEsperInfo|{%85}Bu psişik yetenekle {o}görünmez {/}ol,\n{o}PSI güçleri olan bir çocuk{/} gibi\nçarpıcı {o}elektrik alanları{/} yarat.\nBilim bu alanı hâlâ tam olarak\nçözebilmiş değil.{%100}
+AblCutterTitle*|Kesici
+AblCutterInfo|{%85}Fırlatılınca eline geri dönen bir\nbumerang. Güç toplayabilir, {o}uçuş\nyolunu{/} yukarı ya da aşağı çevirebilir\nve {o}ipleri kesebilirsin{/}!{%100}
+AblCrashTitle*|Patlama
+AblCrashInfo|{o}TEHLİKE{/}!\nBu yeteneği kullanırken çok\ndikkatli ol. Yalnızca bir kez\nkullanılabilir, boşa harcama!
+AblCircusTitle*|Sirk
+AblCircusInfo|{%85}Popstar halkı {o}eğlenmeye{/} bayılır.\nBu Kopya Yeteneği onların aklını\nbaşından alacak, garanti!{%100}
+AblJetTitle*|Jet
+AblJetInfo|{%95}{o}Aerodinamik güçle {/}dolu bu\nyetenek geri döndü! {1.1} ile\ngüç topla ve {o}son {/}sürat\ndüşmanlara doğru {o}fırla{/}! {%100}
+AblStoneTitle*|Taş
+AblStoneInfo|{%85}Kirby, Taş yeteneğiyle taş gibi olur!\n{o}Yokuşlardan kay{/} ve düşmanları göz\naçıp kapayana dek {o}ez{/}! O kadar çok\nşekli var ki sırada ne olduğunu\nkim bilir?{%100}
+AblSniperTitle*|Okçu
+AblSniperInfo|{%90}{o}Doğru anı bekle{/} ve atışını yap.\nGölgelere gizlen, bir {o}Keskin\nNişancı{/} ol! İsabetli atışlarınla\ndar yerlerin {o}arasından {/}bile\nvurabilirsin.{%100}
+AblSparkTitle*|Kıvılcım
+AblSparkInfo|{%85}{o}+Kontrol Pedi'ne hızla bas{/},\ngüç topla ve bir enerji\nkalkanı oluştur! Kıvılcım\nyeteneğiyle plazma atışı\nbile yapabilirsin!{%100}
+AblSleepTitle*|Uyku
+AblSleepInfo|{%85}{o}Uyku {/}elbette önemlidir ama yanlış\nyerde uyuyakalmak tehlikeli olabilir!\nNeyse ki {o}düğmelere art arda\nbasarak {/}çabucak uyanabilirsin.{%100}
+AblSwordTitle*|Kılıç
+AblSwordInfo|{%84}Yakın dövüş silahlarının tartışmasız\nkralı. {o}Delici Saplama{/}, {o}Dönen\nKesik{/}, {o}Aşağı Saplama{/}... Saymakla\nbitmez. Hatta {o}yeşilli efsanevi\nkahraman{/} gibi bile davranabilirsin!{%100}
+AblDoctorTitle*|Doktor
+AblDoctorInfo|{%85}{o}Tıp{/} ve {o}bilim{/} konusunda bilgili\nDoktor Kirby'nin hızlı ve yıkıcı\nbir sürü saldırısı var!{%100}
+AblNinjaTitle*|Ninja
+AblNinjaInfo|{%85}{o}Gizli dövüş{/} sanatında ustalaşan bu\nyetenek, uzak diyarların eski\nbelgelerinde bulunan türlü hamleler\niçerir. Bilim bunu açıklayamıyor.{%100}
+AblParasolTitle*|Şemsiye
+AblParasolInfo|{%85}Düşen nesnelerden {o}korun {/}ya da\nhavada {o}süzülerek{/} gez. Su sıçratıp\ndüşmanlara saldırabilir, {o}yangınları\nsöndürebilirsin{/}.{%100}
+AblHammerTitle*|Çekiç
+AblHammerInfo|{%85}{o}Bizzat kraldan ödünç alınmış{/} dev bir\nçekiç. Kayaları toza çevir, {o}kazıkları{/}\nyere çak. Son sözü {o}Alev Çekici{/} ile\nsöyle ve {o}ateşli {/}bir patlama yarat!{%100}
+AblBeamTitle*|Işın
+AblBeamInfo|{%85}Bu yetenek sana {o}elektriğe\n{/}hükmetme gücü verir. {o}Basit{/}\ngörünür ama bilim nasıl çalıştığını\n{o}henüz açıklayamıyor{/}.{%100}
+AblFireTitle*|Ateş
+AblFireInfo|{%85}Bu {o}alevli {/}yetenekle Kirby\nateş püskürtür! {o}Fitili yak{/}\nve kendini tutuştur, {o}alevin\ndaha da güçlensin{/}!{%100}
+AblFighterTitle*|Dövüşçü
+AblFighterInfo|{%85}Bu yetenek {o}dövüş{/} gücünü zirveye\nçıkarır! Kirby'nin ses hızını aşan\n{o}yumrukları{/} ve {o}tekmeleri{/},\n{o}dövüşte {/}sınır tanımaz.{%100}
+AblWheelTitle*|Teker
+AblWheelInfo|{%85}Gaza bas ve {o}Hızlan{/}! Hızın\nolduğu sürece {o}yenilmezsin{/}!\nAma {o}çukurlara dikkat{/}!{%100}
+AblBombTitle*|Bomba
+AblBombInfo|{%85}{o}Kocaman bir bomba{/} kaldır, {o}açıyı{/}\nayarla ve fırlat. Uzaktan {o}patlat{/},\n{o}havaya uçur{/}, {o}yok et{/}! Ya da bombayı\ndüşmanın dibine bırakıver. {o}GÜÜM{/}!{%100}
+AblPoisonTitle*|Zehir
+AblPoisonInfo|{%85}Canlı cansız her şey için oldukça\n{o}tehlikeli bir yetenek{/}. {o}Zararlı\n{/}maddeler içeren {o}aşındırıcı sıvıyla\n{/}düşmanlara saldırabilirsin.{%100}
+AblMikeTitle*|Mikrofon
+AblMikeInfo|{%85}{o}Müzik {/}genelde {o}rahatlatır{/} ama bu,\n{o}kimin söylediğine{/} bağlı. Neyse ki\nKirby'nin enerjisi yalnızca üç\nşarkıya yetiyor.{%100}
+AblMirrorTitle*|Ayna
+AblMirrorInfo|{%85}Bu {o}gizemli {/}çoğalma yeteneği {o}büyülü\nbir teknik{/} kullanır. Savunma\nsırasında gelen saldırılara {o}kendi\nkendine karşılık verir{/}.{%100}
+AblUfoTitle*|UFO
+AblUfoInfo|{%85}{o}Tanımlanamayan bir uçan\ncisim görüldü!{/} Bu yeteneği\nkopyalayabildiğin için\nçok şanslısın!{%100}
+AblLeafTitle*|Yaprak
+AblLeafInfo|{%85}Bu keskin yetenekle {o}rüzgârda bir\nyaprak {/}ol. {o}Dans eden yapraklarla\n{/}her şeyi doğra ya da savunmaya\ngeç ve-- Hey, {o}nereye kayboldun{/}?!{%100}
+AblSmashTitle*|Smash Bros.
+AblSmashInfo|{%115}{o}Dövüşe hazırsın!{%115}\n\nSmash Bros.\nyeteneğini kaptın!{%115}{/}{%100}
+AblMetaknightTitle5|{%90}Özel Teknik 1{%100}
+AblMetaknightTitle6|{%90}Özel Teknik 2{%100}
+AblMetaknightTitle*|Meta Knight
+AblMetaknightInfo|{%85}Kirby {o}uyurken{/} maskeli şövalye\nkötülükle savaşmak için döndü.\nMeta Puan topla, alt ekrana {o}dokun\n{/}ve {o}özel saldırılarını{/} yap. {%100}
+AblArmorNormalTitle*|Robobot Zırhı
+AblArmorNormalInfo|{%85}Bu {o}gizemli robot{/}, {o}pilotuna{/} göre\nfarklı güçler üretir. {o}Kirby{/}'nin Kopya\nYeteneği onu {o}şekil değiştiren\nbir kopya robotuna{/} dönüştürdü!{%100}
+AblArmorIceTitle*|Buz Modu
+AblArmorIceInfo|{o}Buz gibi bir ezici{%100}!\nKötüler onu görünce\ntir tir titrer...\nKar Fırtınası!{%100}{/}
+AblArmorEsperTitle*|ESP Modu
+AblArmorEsperInfo|{o}En büyük silah\nzihindir!\nPsi Şimşeği!{/}
+AblArmorCutterTitle*|Kesici Modu
+AblArmorCutterInfo|{o}Adaletin kılıcı\ngöğü ikiye böler!\nYüksek hızlı\nDönen Testere!{/}
+AblArmorJetTitle*|Jet Modu
+AblArmorJetInfo|{o}Bu kanatlardan\nkaçış yok.\nHedef kilitlendi...\nFüze Yağmuru!{/}
+AblArmorStoneTitle*|Taş Modu
+AblArmorStoneInfo|{o}Taş yumruklarla\nöfkeni boşalt!\nYeri titreten\nKaya Kıran!{/}
+AblArmorSparkTitle*|Kıvılcım Modu
+AblArmorSparkInfo|{o}Çarpıcı bir\nelektrik gücü!\nKarşınızda\nTop Atışı!{/}
+AblArmorSwordTitle*|Kılıç Modu
+AblArmorSwordInfo|{o}Bilimin kılıcıyla\nkötülüğe haddini\nbildir!\nGüçlü Işın Kılıcı!{/}
+AblArmorParasolTitle*|Şemsiye Modu
+AblArmorParasolInfo|{o}Dön, süzül ve\ngöklere uzan!\nRüzgâr ol...\nŞemsiye Hücumu!{/}
+AblArmorBeamTitle*|Işın Modu
+AblArmorBeamInfo|{o}Seken enerjiyle\nkötüleri kovala!\nGizemli\nZikzak Şok!{/}
+AblArmorFireTitle*|Ateş Modu
+AblArmorFireInfo|{o}Alevler içinde, kızıl\nbir ejderha kuyruğu\ngibi! Hepsini yak:\nKızıl Kuyruk!{/}
+AblArmorWheelTitle*|Teker Modu
+AblArmorWheelInfo|{o}Efsanevi yarışçı\npiste fırlıyor.\n3, 2, 1...\nTurbo Hızlanma!{/}
+AblArmorBombTitle*|Bomba Modu
+AblArmorBombInfo|{o}Durdurulamaz\nyürüyen bombalar!\nBomba Taburu!{/}
+AblArmorMikeTitle*|Mikrofon Modu
+AblArmorMikeInfo|{o}Patlayıcı ses\nkulaklarını\nçınlatır.\nYıkım Amfisi!{/}
+AblArmorHalberdTitle*|Halberd Modu
+AblArmorHalberdInfo|Robobot Zırhı, Meta Knight'ın\ngemisini taradı! {o}Gezegen\nYıkıcı{/} ile donandı. Enkaz çek,\nsonra {%95}{1.0}{%100} ile ateşle!
+AblArmorFinalInfo|Kirby, Halberd'dan iner ve\n{o}son savaş{/} için {o}Star Dream{/}'in\n{o}çekirdeğine {/}gider.\n{o}Asi makineyi{/} durdurmanın\nzamanı geldi!
+AblTiltTitle1|Eğim Ayarı
+SpVSIrongiant|Vs. Gigavolt
+SpVSIrongiantInfo|Gizemli {o}istilacıların{/} yaptığı etkileyici\nbir makine. İleri {o}teknolojiyle{/} tıka basa\ndolu. Bu {o}dev robotun {/}zayıf bir noktası\nolup olmadığı bilinmiyor.
+SpVSGigairongiant|Vs. Gigavolt II
+SpVSGigairongiantInfo|Gigavolt'un ikinci sürümü, her türlü\nengeli yok etmek için geliştirildi.\n{o}8,6 milyar Haltmann{/} tutan fiyatı, ilk\nnesil Gigavolt'un tam {o}iki katı{/}.
+SpVSBattlefortress|Vs. C.O.G.S.
+SpVSBattlefortressInfo|Bu yolu dev çarklardan oluşan {o}dişli\nbir üs {/}koruyor. Toplar, {o}çarklarla\n{/}birlikte dönüp {o}hedeflere{/} nişan alıyor.\nBu üs yok edilmeden\n{o}ilerlemek imkânsız{/}.
+SpVSCorekaboola|Vs. Core Kabula
+SpVSCorekaboolaInfo|Uçan iç silah ortaya çıktı. {o}Kabula{/}'nın\n{o}araştırma tesisinin{/} {o}güç çekirdeği\n{/}olduğu kimin aklına gelirdi? Bu uçan\ngüvenlik makinesini alaşağı et!
+SpVSWhispyborg|{%95}Vs. Clanky Woods{%100}
+SpVSWhispyborgInfo|{o}Whispy Woods{/}, bacak niyetine\nmatkaplarla {o}özgürce koşturan {/}bir\nmakineye dönüştürüldü. Üstüne bir de\ndev gibi {o}güçlü{/} bir vida takıldı.
+SpVSWhispyborgEx|{%85}Vs. Clanky Woods 2.0{%100}
+SpVSWhispyborgExInfo|Clanky Woods {o}yeniden tasarlandı{/} ve\n{o}geliştirildi{/}. Düşük {o}yakıt tüketimi {/}ve\naz salım, şirketin yeni {o}çevre dostu\n{/}atılımının kanıtı. Üstelik önceki\nmodelin yalnızca {o}yarı{/} fiyatına!
+SpVSHolographysystems|{%86}Vs. Holo Savunma API{%100}
+SpVSHolographysystemsInfo|Bu alanı {o}davetsiz misafirlerden{/}\nkoruyan holografik{o} güvenlik sistemi{/}.\nGeçmiş savaş verilerini inceler ve\nart arda {o}holografik {/}muhafız üretir.
+SpVSHolographysystemsEx|{%74}Vs. Holo Savunma API 2.0{%100}
+SpVSHolographysystemsExInfo|{o}Ana Bilgisayar'ın{/} yeniden tasarladığı\nbu sistem, başka bir gezegende\nbulunan bir {o}plana {/}dayanır. {o}Verilerin\n{/}bir kısmı {o}eksik{/} olduğundan gerçek\n{o}gücünü{/} gösteremez.
+SpVSHolokracko|Vs. Holo-Kracko
+SpVSHolokrackoInfo|Bu gezegenin göklerinde {o}çok eski\nzamanlardan beri{/} yaşadığı sanılan\n{o}bulut canavarının{/} verileriyle yapıldı.\n{o}Atmosferden{/} güç alan {o}elektrikli\n{/}saldırılarda ustadır.
+SpVSHolokrackoEx|{%90}Vs. Holo-Kracko 2.0{%100}
+SpVSHolokrackoExInfo|{o}Bulut canavarının {/}verileri daha da\nincelendi ve çok daha acımasız\nsaldırılar keşfedildi. Yeni tasarıma\n{o}eklenen{/} bu saldırılar Holo-Kracko'yu\niyice {o}güçlendirdi{/}.
+SpVSHolospherelowpers|Vs. Holo-Doomers
+SpVSHolospherelowpersInfo|{o}Başka bir boyutta{/} yuvalanan\ncanavarların hologramı. Asıl Doomer'lar\nkırmızı ve maviydi. Kadim teknoloji\niçeren {o}Enerji Küreleri'ni{/} yemeye\nbayılırlar.
+SpVSHolospherelowpersEx|{%85}Vs. Holo-Doomers 2.0{%100}
+SpVSHolospherelowpersExInfo|Bu canavarlar, {o}Susie'nin\n{/}yolculuklarında topladığı verilerle\nyaratıldı. {o}Başka bir boyuttan{/} gelen\nasıl canavarlarla {o}nerede ve ne zaman\n{/}karşılaştı? {o}Kim bilir{/}?
+SpVSHoloicedragon|{%94}Vs. Holo-Ice Dragon{%100}
+SpVSHoloicedragonInfo|Çağlar boyunca yaşamış {o}kadim {/}bir canlı\nolan {o}hayalet ejderhanın{/} hologramı.\nÇoğu ejderha {o}ateş{/} püskürtür ama bu\nmavi ejderha, içinde {o}ürettiği {/}{o}buzla\n{/}saldırır.
+SpVSHoloicedragonEx|{%79}Vs. Holo-Ice Dragon 2.0{%100}
+SpVSHoloicedragonExInfo|Kadim bir {o}ejderhadan{/} oluşturulan\nhologram. Ejderhalar artık görülmüyor\nama belki biri {o}bir yerlerde{/}, ıssız bir\nadanın mağarasında {o}sessizce\nyaşıyordur{/}. Kim bilir?
+SpVSHologaraga|{%85}Vs. Holo-Coily Rattler{%100}
+SpVSHologaragaInfo|{o}Gök Halkı'nın{/} kutsal saydığı simgenin\nhologramı. {o}Zayıf noktası{/}, başındaki\nveriler. {o}Güçlü enerjiyle{/} dolu bir {o}yılan\nkuklasından {/}ibaretti ama eskiden ona\n{o}tanrı{/} gibi tapılırdı.
+SpVSHologaragaEx|{%80}Vs. Holo-C. Rattler 2.0{%100}
+SpVSHologaragaExInfo|Bu canavarı kutsal sayan {o}Gök\nHalkı'nın {/}hâlâ var olduğu söylenir.\nÇok uzakta yaşadıkları için makineleşme\nistilası onlara {o}ulaşmamış {/}olmalı.
+SpVSSusie|Vs. Susie
+SpVSSusieInfo|{o}Haltmann Works Şirketi{/} başkanının\n{o}yönetici asistanı{/}. Unvanı "sekreter"\nolsa da süregelen {o}istila projesinin{/}\n{o}asıl sorumlusu{/} odur.
+SpVSSusieEx|Vs. Susie 2.0
+SpVSSusieExInfo|Sue, {o}çocukken{/} bir Ana Bilgisayar\ndeneyindeki kazada {o}kayboldu{/}. {o}Onca\nzaman sonra{/} neden şirkete katıldı?\nTam adı {o}Susanna Patrya Haltmann{/}.
+SpVSMetaknightborg|Vs. Mecha Knight
+SpVSMetaknightborgInfo|Haltmann Works ordusuna tek başına\nkafa tutan {o}Popstar'lı kılıç ustası{/}.\nYenildi ve Kirby'ye saldırması için\n{o}programlanmış{/} bir {o}sayborg askere\n{/}dönüştürüldü.
+SpVSMetaknightborgEx|{%80}Vs. Seri Mecha Knight{%100}
+SpVSMetaknightborgExInfo|Bu {o}seri üretim modeli{/}, geliştirilmiş bir\n{o}Mecha Knight {/}modeline dayanır. {o}Ticari\nüretime{/} geçilirse şirketin askerî gücü\n{o}büyük ölçüde {/}artacak.
+SpVSClonededede|Vs. Dedede Klonu
+SpVSClonedededeInfo|{%90}Susie, gezegenin en güçlü canlılarından {o}Kral\nDedede{/}'nin DNA'sını bir şekilde ele geçirip\nbu klonu yarattı. {o}Sesi{/} ve {o}görünüşü {/}asıl\nDedede ile aynı... Üstelik ondan daha\n{o}güçlü{/} bile olabilir.{%100}
+SpVSClonedededeEx|{%85}Vs. Dedede Klonu 2.0{%100}
+SpVSClonedededeExInfo|{o}Kral Dedede{/}'nin {o}görünüşüne {/}ve {o}sesine\n{/}sahip ama ruhuna değil. Bazı şeyler\nklonlanamaz. Deneme modellerinin kimi\nyalnızca {o}yemek{/} düşündü, kimi bir\n{o}böcekten{/} korktu, hepsi {o}kusurluydu{/}.
+SpVSClonedededeWithCannon|{%73}Vs. Dedede Klonları ve D3{%100}
+SpVSClonedededeWithCannonInfo|Dedede'nin klonunda bir şey eksikti:\n{o}muazzam güçlü{/} bir silah. Susie bunu\nfark edince {o}üç {/}Dedede Klonu'nun\nyönettiği üç boyutlu {o}D3 Topu'nu{/}\ndevreye soktu.
+SpVSClonedededeWithCannonEx|{%65}Vs. Dedede Klonları ve D3 2.0{%100}
+SpVSClonedededeWithCannonExInfo|Bu{o} üç boyutlu top {/}son derece {o}pahalıdır{/}:\nFiyatı Mecha Knight'ın tam {o}dört katı{/}.\nYine de Haltmann'ın saf altından\n{o}Yönetici Zırhı{/}'ndan çok daha ucuzdur.
+SpVSMetaknightborgkai|Vs. Mecha Knight+
+SpVSMetaknightborgkaiInfo|Hurdaya dönen {o}Mecha Knight{/} kapsamlı\nbir {o}yükseltmeden{/} geçti. Onu {o}eski\ngörkemine{/} kavuşturmanın bir yolu\nvar mı?
+SpVSPresident|{%80}Vs. Başkan Haltmann{%100}
+SpVSPresidentInfo|{o}- Yüce Haltmann -{/}\nYüce Haltmann, hayranız biz,\nZaman, mekân hep sende!\nHer gün şanına şan kattık,\nNur var asil çehrende!
+SpVSPresidentEx|{%80}Vs. Bşk. Haltmann 2.0{%100}
+SpVSPresidentExInfo|Tam adı {o}Max Profitt Haltmann{/}. Uzun\nzaman önce {o}tek çocuğunu {/}bir kazada\nkaybettiğinden beri hayatını şirketine\nadadı. Oysa tek {o}dileği{/}, {o}kızını bir kez\ndaha görmek{/}...
+SpVSMothercomputerSTG1|Vs. Star Dream
+SpVSMothercomputerSTG1Info|{%90}Haltmann'la {o}bütünleşen{/}, galaksinin en\ngelişmiş bilgisayarı {o}bilinç kazandı{/}. Eski\nefendisinin {o}sonsuz refah{/} dileğini yerine\ngetirmek için... {o}var olan tüm canlıları yok\netmeye{/} karar verdi!{%100}
+SpVSMothercomputerSTG2Info|Star Dream, Haltmann'ın zihnini {o}yutuyor{/}.\nDevasa {o}Erişim Gemisi{/} ile birleşen {o}Star\nDream{/}, {o}bilinçli bir gezegene{/} dönüştü.\nMakine efendisini de amacını da\nyitirdi. {o}Onu durdurmak şart{/}!
+SpVSMothercomputerScrewInfo|Enerji değeri, {o}savaş robotumuz{/} {o}İstilacı\nZırhı{/}'nı kat kat aşıyor. Bu canlının\nneredeyse {o}sonsuz gücü{/} şaşırtıcı.\nHayatta kalma {o}olasılığı {/}hesaplanıyor...\nDurum pek parlak değil.
+SpVSDarkmatterclone|{%85}Vs. Dark Matter Klonu{%100}
+SpVSDarkmattercloneInfo|Bu {o}karanlık kılıç ustasını{/} yaratmak {o}Star\nDream{/}'in sınırlarını zorladı. Klonlama\nbaşarılı oldu ama veriler ancak {o}kısmen{/}\nçözülebildi, {o}gerçek biçimi{/} henüz\nortaya çıkmadı.
+SpVSQueensectniaclone|{%95}Vs. Sectonia Klonu{%100}
+SpVSQueensectniacloneInfo|Veriler, istilacıların rastladığı dev bir\n{o}çiçeğin {/}izlerinden toplandı. Klonlanınca\nortaya {o}böcek kraliçe{/} çıktı. Verilerinde\n{o}1.000 yıllık{/} bir döneme yayılan\ncanlıların izleri var.
+SpVSGalacticknightreturns|{%68}Vs. Galacta Knight Dönüyor{%100}
+SpVSGalacticknightreturnsInfo|Bu {o}kadim kılıç ustası{/}, {o}muazzam gücüyle{/}\nkorku salar. O bir klon değil. Uyandırıldı\nve uzay-zamanın ötesindeki {o}boyutlar\narası bir yoldan{/} buraya getirildi. 
+SpVSMothercomputersoulSTG1|{%82}Vs. Star Dream Soul OS{%100}
+SpVSMothercomputersoulSTG1Info|{o}Son program {/}devreye girdi. Hesaplanan\nzafer olasılığı {o}%99,99{/}. Ancak Haltmann'ın\n{o}ruhundan{/} küçük bir parça hâlâ\nsilinmedi ve bu, planlarını altüst\nedebilir.
+SpVSMothercomputersoulSTG2Info|"Böyle {o}korkunç {/}bir makineyi neden\nyeniden çalıştırdım? Ah, hatırladım...\n{o}Onu{/} son bir kez görmek istemiştim. Ne\nahmaklık! Hiçbir makinenin bu {o}hayali\n{/}gerçek kılamayacağını {o}bilmeliydim{/}."
+SpVSMothercomputersoulInfo|Haltmann'ın tüm {o}anıları sistemden\nsilindi{/}. Ondan kalan son iz olan ruhu\nbile yok oldu. Neredeyse kusursuz bir\nvarlık olan Star Dream artık soğuk,\nakılsız bir makineden ibaret.
+SpArena|Arena
+SpArenaInfo|Arena'da ayakta kalmak için {o}kazanman\n{/}gerekir. Kirby'ye neden {o}pembe şeytan{/}\ndendiğini bu bosslar birazdan öğrenecek.
+SpTrueArena|Gerçek Arena
+SpTrueArenaInfo|{o}En çetin {/}savaş başladı. Burada çarpışan\ngüçlerin haddi hesabı yok. Bu gezegenin\n{o}en güçlü savaşçısını {/}bu {o}gerçek son\nsavaş {/}belirleyecek.
+AblNormalDrawing|İçine Çek/Püskürt
+AblNormalDrawn|Yut/Kopyala
+AblNormalJump|Zıpla/Süzül
+AblNormalDash|Koş
+AblNormalSliding|Kayarak Vur
+AblNormalDump|Yeteneği Bırak
+AblNormalAssistStar|Yardım Yıldızı
+AblNormalGuard|Savun
+AblNormalGuard2|Kaçın
+AblNormalGuard3|Havada Kaçın
+AblNormalPlancha|Hızlı İniş
+AblNormalDrawnBtn|Düşman ya da nesne\nçektikten sonra {1.7}
+AblNormalGuard3Btn|Havada {1.4}/{1.5}
+AblNormalPlanchaBtn|Havada {1.7}{1.7}
+AblNormalWaterSwim|Yüz
+AblNormalWaterSwim2|Yukarı Yüz
+AblNormalWaterPistol|Su Tabancası
+AblNormalWaterAbl|{%95}Bazı Kopya Yetenekleri su altında da işe yarar.{%100}
+AblNormalWaterPistolBtn|Su altında {1.1}
+AblIceSlide|Buz Pateni
+AblIceBreath|Buz Nefesi
+AblIceKick|Buz Tekmesi
+AblIceSprinkler|Buz Serpintisi
+AblIceSprinklerFast|{%95}Süper Buz Serpintisi{%100}
+AblIceBlizzard|Buz Fırtınası
+AblIceFill|Buz Vakumu
+AblIceVomit|Buz Fırlatma
+AblIceGuard|Buz Kalıbı
+AblIceGuardOff|Buz Saçma
+AblIceTackle|Buz Topu
+AblIceKickBtn|Buza dokununca
+AblIceSprinklerBtn|Havada {1.1}
+AblIceSprinklerFastBtn|Havada koşarken {1.1}
+AblIceBlizzardBtn|{%95}Koşarken {1.1} basılı tut\nya da art arda {1.1}{%100}
+AblIceFillBtn|Düşmanın yanında\n{1.11} + {1.1}
+AblIceVomitBtn|Buz Vakumu + {1.1}
+AblIceGuardOffBtn|Buz Kalıbı sırasında\n{1.4}/{1.5} bırak
+AblIceTackleBtn|Koşarken {1.7} + {1.1}
+AblWhipSlash|Kırbaç Darbesi
+AblWhipItemCatch|Her kırbaç hamlesi eşya yakalar!
+AblWhipMultiAttack|100'lü Kırbaç
+AblWhipRoof|Tavan Darbesi
+AblWhipJump|Zıplama Darbesi
+AblWhipTyphoon|Kırbaç Hortumu
+AblWhipCicleRibon|100'lü Atılım
+AblWhipCapture|Kırbaçla Yakala
+AblWhipBeatFront|Öne Kırbaç
+AblWhipBeatDouble|Çift Kırbaç
+AblWhipBeatBack|Arkaya Kırbaç
+AblWhipBeatHight|Yukarı Kırbaç
+AblWhipSlashBtn|{1.1} bas ve bırak
+AblWhipMultiAttackBtn|Art arda {1.1}
+AblWhipRoofBtn|{1.6} + {1.1} bırak
+AblWhipJumpBtn|Havada {1.7} + {1.1}
+AblWhipTyphoonBtn|{1.7}, sonra {1.6} + {1.1}
+AblWhipCicleRibonBtn|Koşarken {1.1}
+AblWhipCaptureBtn|{1.1} basılı tut ve bırak
+AblWhipBeatFrontBtn|Kırbaçla Yakala +\n{1.1} / {1.9}
+AblWhipBeatDoubleBtn|Kırbaçla Yakala + {1.7}
+AblWhipBeatBackBtn|Kırbaçla Yakala + {1.8}
+AblWhipBeatHightBtn|Kırbaçla Yakala + {1.6}
+AblEsperPsychokinesis|Psikokinezi
+AblEsperPsychoMove|PK Kaydırma
+AblEsperElectricalMove|PK Elektro Kaydırma
+AblEsperVanish|Kaybolma
+AblEsperTelepoWarp|Belirme
+AblEsperTelepoDodge|PK Kaçış
+AblEsperVisionaryDodge|PK Öngörü
+AblEsperPsychoMoveBtn|{1.1} basılı tut + {1.14}
+AblEsperElectricalMoveBtn|{1.1} uzun süre basılı\ntut, sonra {1.14}
+AblEsperVanishBtn|Koşarken {1.1} basılı tut
+AblEsperTelepoWarpBtn|Kaybolma sonrası\n{1.1} bırak
+AblEsperTelepoDodgeBtn|Darbe almadan\nhemen önce {1.4}/{1.5}
+AblEsperVisionaryDodgeBtn|Darbe alırken\n{1.4}/{1.5}
+AblCutterBoomerang|{%99}Kesici Bumerang{%100}
+AblCutterDashAttack|Kesici Atılım
+AblCutterDrop|Süpüren Kesici
+AblCutterDropHight|Kesici Düşüşü
+AblCutterKaratake|Yaran Kesici
+AblCutterFinalCombo|Son Kesici
+AblCutterBoomerangHyper|Hiper Bumerang
+AblCutterDropBtn|Havada {1.1}\nbasılı tut
+AblCutterKaratakeBtn|Düşmanın\nyanında {1.1}
+AblCutterFinalComboBtn|Düşmanın yanında\nart arda {1.1}
+AblCutterBoomerangHyperBtn|{1.1} basılı tut ve bırak
+AblCrashFire|Patlama Topu
+AblCrashHellFire|Süpernova
+AblCrashFireBtn|{1.1}, sonra bırak
+AblCrashHellFireBtn|{1.1} basılıyken {1.14} hızla\noynat, sonra bırak
+AblCircusRollFrontBack|Takla
+AblCircusRollBack|Geri Takla
+AblCircusFlamingHoop|Ateş Çemberi
+AblCircusBalanceBall|Topta Denge
+AblCircusJuggling|Lobut
+AblCircusJugglingFire|Alevli Lobut
+AblCircusTrampoline|Trampolin
+AblCircusAcrobat|Akrobasi
+AblCircusBaloon|Balon Sanatı
+AblCircusFlamingHoopBtn|Koşarken {1.1}\nbas ve bırak
+AblCircusJugglingFireBtn|{1.6} + art arda {1.1}
+AblCircusTrampolineBtn|{1.7}, sonra\n{1.6} + {1.1}
+AblCircusAcrobatBtn|Trampolin sırasında\nhavada {1.6} + {1.1}
+AblCircusBaloonBtn|{1.1} basılı tut
+AblJetCharge|Güç Depola
+AblJetKick|Tekme
+AblJetJetKick|Jet Tekmesi
+AblJetJetHeadbutt|Jet Kafa Atışı
+AblJetJetDash|Jet Atılımı
+AblJetJetBurn|Jet Patlaması
+AblJetJetCracker|Jet Fişeği
+AblJetJetCatch|Jet Kapışı
+AblJetBlow|Jet Darbesi
+AblJetDivingRocket|Roket Dalışı
+AblJetChargeStock|Gücü Sakla
+AblJetHoverHeat|Süzülme
+AblJetExplodingJump|Ultra Jet Zıplayışı
+AblJetChargeBtn|{1.1} basılı tut
+AblJetKickBtn|{1.1} bırak
+AblJetSomersaultBtn|{1.6} + hızlıca {1.1}
+AblJetJetKickBtn|Güç depola,\nsonra {1.1} bırak
+AblJetJetHeadbuttBtn|Havada {1.1} bırak
+AblJetJetDashBtn|Gücü tam depola,\nsonra {1.1} bırak
+AblJetJetBurnBtn|Jet Atılımı ile\nduvara çarp
+AblJetJetCrackerBtn|Jet Atılımı, sonra {1.1}
+AblJetJetCatchBtn|Düşmanın yanında\n{1.11} + {1.1}
+AblJetBlowBtn|Jet Kapışı,\nsonra {1.1} bırak
+AblJetDivingRocketBtn|Gücü tam depola,\nsonra Jet Darbesi
+AblJetChargeStockBtn|Gücü tam depola,\nsonra {1.0} / Savun
+AblJetHoverHeatBtn|Havada {1.0}
+AblJetExplodingJumpBtn|Gücü tam depola,\nsonra havada {1.0}
+AblStoneNormal|Taşa Dönüş
+AblStoneFallingAir|Taş Ezmesi
+AblStoneDash|Turbo Taş
+AblStoneFallingAirHeavy|Ağır Ezme
+AblStoneUpperCut|Taş Aparkat
+AblStoneCriticalUpperCut|Güçlü Aparkat
+AblStoneSlide|Yokuş Kayışı
+AblStoneRotate|Fırıl Fırıl
+AblStoneNoDamage|Taşken çoğu saldırı sana işlemez!
+AblStoneUpperCutBtn|{1.6} + {1.1}\nbas ve bırak
+AblStoneCriticalUpperCutBtn|{1.6} + {1.1} basılı tut
+AblStoneSlideBtn|Yokuşta {1.1}
+AblStoneRotateBtn|Taşa dönüşmüşken\nkoş
+AblSniperShot|Atış
+AblSniperSnipeShot|Nişancı Atışı
+AblSniperArrowSlash|Sihirli Yıldız Oku
+AblSniperUnderShot|Keskin Nişancı
+AblSniperSlash|Ok Kesiği
+AblSniperSkyShot|Göğe Atış
+AblSniperSkyShotShower|Ok Yağmuru
+AblSniperJumping|Sıçrayan Sadak
+AblSniperSquat|Kamuflaj
+AblSniperSquatShot|Pusu Atışı
+AblSniperCrawl|Sürünme
+AblSniperSnipeShotBtn|{1.1} ile güç topla,\nsonra bırak
+AblSniperArrowSlashBtn|{1.1} daha uzun tut,\nsonra bırak
+AblSniperUnderShotBtn|{1.1} basılıyken\n{1.13}
+AblSniperSkyShotShowerBtn|{1.6} + {1.1} basılı\ntut, sonra bırak
+AblSniperSquatShotBtn|Kamuflaj\nsırasında {1.1}
+AblSniperCrawlBtn|Kamuflaj\nsırasında {1.19}
+AblSparkAttack|Kıvılcım Saldırısı
+AblSparkStored|Güç Topla
+AblSparkArrow|Kıvılcım Oku
+AblSparkLaser|Kıvılcım Lazeri
+AblSparkCannon|Kıvılcım Dalgası
+AblSparkBarrier|Kıvılcım Kalkanı
+AblSparkOver|Yıldırım
+AblSparkUnder|Şimşek Darbesi
+AblSparkStoredBtn|{1.14} ile farklı\nyönlere bas
+AblSparkArrowBtn|Az güç + {1.1}
+AblSparkLaserBtn|Orta güç + {1.1}
+AblSparkCannonBtn|Tam güç + {1.1}
+AblSparkBarrierBtn|Güç Topla\nile oluşur
+AblSleepGetUp|Erken Uyan
+AblSleepNormalBtn|Yutunca
+AblSwordBeam|Kılıç Işını
+AblSwordComboAttack|{%99}Seri Kılıç Saldırısı{%100}
+AblSwordSkyCharge|{%98}Gök Enerjisi Kılıcı{%100}
+AblSwordDashWater|Su Altı Dönüşü
+AblSwordBeamBtn|Sağlık tamken {1.1}
+AblSwordComboAttackBtn|Tepeden Kesik\nsonrası {1.1}
+AblSwordChoppingUnderBtn|Kes ve Sapla sonrası\nhavada {1.7}+{1.1}
+AblSwordRollBtn|{1.1} basılı tut,\nsonra bırak
+AblSwordTornadeBtn|{%98}{1.1} basılı tut,{%100}\n{%98}{1.6} ile bırak{%100}
+AblSwordSkyChargeBtn|{1.6} basılıyken\n{1.1} basılı tut
+AblSwordDashWaterBtn|Yüzerken {1.1}
+AblDoctorBoundCapsule|Zıplayan Kapsül
+AblDoctorOverDose|Hap Vuruşu
+AblDoctorDrugStore|Eczane
+AblDoctorImpact|Not Panosu Darbesi
+AblDoctorLaboBtn|{1.7} + {1.1} iyice uzun\nbasılı tut ve bırak
+AblDoctorKeepLaboBtn|Laboratuvarda\n{1.0}/Savun
+AblDoctorSpinBtn|Havada koşarken\n{1.1} bırak
+AblDoctorDrugStoreBtn|Havada koşarken\n{1.1} basılı tut
+AblNinjaKunai|Bıçak Fırlatma
+AblNinjaSmoke|Sis Perdesi
+AblNinjaFlowerShower|Çiçek Fırtınası
+AblNinjaSlash|Şok
+AblNinjaSlashCombo|Dörtlü Şok
+AblNinjaDash|Gizli Kesik
+AblNinjaKick|Ninja Tekmesi
+AblNinjaAirDrop|Havadan Çakma
+AblNinjaHide|Klon Tekniği
+AblNinjaStickWall|Duvara Tutun
+AblNinjaStickWallKunai|Duvardan Atış
+AblNinjaTriangleJump|Duvardan Zıpla
+AblNinjaWaterIn|{%96}Gizli Su Tabancası{%100}
+AblNinjaFlowerShowerBtn|{1.6}, sonra {1.7} + {1.1}
+AblNinjaSlashComboBtn|Düşmanın yanında\n{1.1} basılı tut
+AblNinjaKickBtn|Havada\n{1.7} + {1.1}
+AblNinjaAirDropBtn|Düşmanın yanında\n{1.11} + {1.1}
+AblNinjaHideBtn|Saldırıdan hemen\nönce {1.4}/{1.5}
+AblNinjaStickWallBtn|Havada, duvara doğru\n{1.19} basılı tut
+AblNinjaStickWallKunaiBtn|Duvara tutunurken {1.1}
+AblNinjaTriangleJumpBtn|Duvara tutunurken {1.0}
+AblNinjaWaterInBtn|Su yüzeyinde\nyüzerken {1.1}
+AblParasolSwing|Şemsiye Savur
+AblParasolSheild|Şemsiye Kalkanı
+AblParasolDirection|Kalkanın Yönünü\nDeğiştir
+AblParasolDril|Şemsiye Matkabı
+AblParasolGuriguri|Şemsiye Çevir
+AblParasolDiving|Şemsiye Dalışı
+AblParasolThrow|Sirk Atışı
+AblParasolFalling|Şemsiyeyle Süzül
+AblParasolWaterDril|Su Altı\nŞemsiye Matkabı
+AblParasolWaterDrilSplash|Yüzey Püskürtmesi
+AblParasolWaterDiving|Su Altı\nŞemsiye Dalışı
+AblParasolDirectionBtn|Şemsiye Kalkanı\nsırasında {1.19}
+AblParasolFallingBtn|Düşerken\nkendiliğinden
+AblParasolWaterDrilSplashBtn|Su yüzeyinde\nyüzerken {1.1}
+AblParasolWaterDivingBtn|Yüzerken\n{1.7} + {1.1}
+AblHammerGiantSwing|Çekiç Savur
+AblHammerRoll|Dev Savuruş
+AblHammerRoolHyper|{%96}Ultra Dev Savuruş{%100}
+AblHammerUnder|Çekiç Çevir
+AblHammerFire|Alev Çekici
+AblHammerBombThrow|Çekiç Fırlat
+AblHammerWaterRoll|{%99}Su Altı Çarkı{%100}
+AblHammerBombThrowBtn|Koşarken {1.2}
+AblBeamCannon|Dalga Işını
+AblBeamCaptuer|Yakalama Işını
+AblFireNormal|Ateş Nefesi
+AblFireDirecrtion|Hedefli Ateş
+AblFireBall|Ateş Topu Fırtınası
+AblFireBurningAttack|Yanış
+AblFireBurningBurn|Kavurucu Yanış
+AblFireSpin|Ateş Topu Dönüşü
+AblFireRollingAttack|Ateşli Yuvarlanış
+AblFireRollingJump|Ateşli Zıplayış
+AblFireRollingClimb|{%120}Ateşli Tırmanış{%100}
+AblFireDirecrtionBtn|Ateş Nefesi + {1.14}
+AblFireBallBtn|Ateş Nefesi sırasında\n{1.8} basılı tut
+AblFireBurningBurnBtn|Yanış sırasında {1.0}
+AblFireSpinBtn|Havada\n{1.7} + {1.1}
+AblFireRollingAttackBtn|Ateş Topu Dönüşü\nile yere değ
+AblFireRollingJumpBtn|Ateş topuyla\nyuvarlanırken {1.0}
+AblFireRollingClimbBtn|Ateş topuyla dönerken\nya da yuvarlanırken\nduvara değ
+AblFighterJump|Seri Yumruk
+AblFighterPanchi|Güçlü Yumruk
+AblFighterUnder|Çelme
+AblFighterSpinKick|Dönen Tekme
+AblFighterTrampleKick|Aşağı Tekme
+AblFighterDoubleKick|Çift Tekme
+AblFighterCannon|Güç Dalgası
+AblFighterMegaCannon|Mega Güç Dalgası
+AblFighterGigaCannon|Giga Güç Dalgası
+AblFighterMegaCannonFast|Ani Mega\nGüç Dalgası
+AblFighterRisingBreak|Yükselen Yumruk
+AblFighterMoonSalto|Ay Taklası Tekmesi
+AblFighterSkyKick|Gök Tekmesi
+AblFighterCapture|Düşmanı Kap
+AblFighterThrow|Kol Atışı
+AblFighterBackThrow|Judo Atışı
+AblFighterJumpBtn|{1.1} (ya da\nart arda bas)
+AblFighterUnderBtn|Koşarken {1.1} bırak
+AblFighterSpinKickBtn|Koşarken {1.1}\nbasılı tut
+AblFighterDoubleKickBtn|Havada {1.1}\nbasılı tut
+AblFighterCannonBtn|{1.7} + {1.1} kısa\ntut ve bırak
+AblFighterMegaCannonBtn|{1.7} + {1.1} daha\nuzun tut ve bırak
+AblFighterMegaCannonFastBtn|{1.7} {1.9} + {1.1}\nbasılı tut
+AblFighterRisingBreakBtn|{1.6} + {1.1}\nbasılı tut
+AblFighterMoonSaltoBtn|Havada, düşmanın\nyanında {1.1} bırak
+AblFighterCaptureBtn|Düşmanın yanında\n{1.11} + {1.1}
+AblFighterThrowBtn|Düşmanı Kap +\n{1.1} ya da {1.11}
+AblFighterBackThrowBtn|Düşmanı Kap +\n{1.12}
+AblWheelCancel|Dur
+AblWheelJump|Zıpla
+AblWheelDown|Vites Küçült
+AblWheelRocket|{%100}Roket Kalkış{%100}
+AblWheelSkyWheel|Gök Tekeri
+AblWheelTurn|Dön
+AblWheelTurnJump|Dönerek Zıpla
+AblWheelCancelBtn|Hızlanırken {1.1}
+AblWheelJumpBtn|Hızlanırken {1.0}
+AblWheelDownBtn|Hızlanırken\nhavada {1.7}{1.7}
+AblWheelRocketBtn|Hızlanırken {1.7}\nbasılı tut ve bırak
+AblWheelSkyWheelBtn|Roket Kalkış\nsırasında {1.0}
+AblWheelTurnBtn|Hızlanırken {1.8}
+AblWheelTurnJumpBtn|Hızlanırken\nart arda {1.19}
+AblBombHold|Bomba Hazırla
+AblBombThrow|Bomba Fırlat
+AblBombDirection|Hedefli Atış
+AblBombBombing|Kendini Patlat
+AblBombStrikeBall|Bomba Bovlingi
+AblBombRunaway|Bomba Bırak
+AblBombSet|Bomba Kur
+AblBombThrowBtn|Bomba Hazırla\nsırasında {1.1} bırak
+AblBombDirectionBtn|Bomba Hazırla + {1.14}
+AblBombBombingBtn|Hazırladığın bombayı\nelinden bırakma
+AblBombRunawayBtn|Düşmanın yanında {1.1}
+AblPoisonStickyAttack|Yapışkan Zehir
+AblPoisonPollute|Zehirli Dayak -\nZehir Bataklığı
+AblPoisonSliding|Zehirli Kayış
+AblPoisonFog|Zehirli Sis
+AblPoisonBabel|Zehir Kulesi
+AblPoisonWiper|Eğik Zehir Kulesi
+AblPoisonStrike|Yapışkan Darbe
+AblPoisonBall|Zehir Topu
+AblPoisonPolluteBtn|Düşmanın yanında\nart arda {1.1}
+AblPoisonWiperBtn|Zehir Kulesi + {1.19}
+AblPoisonBallBtn|Havada koşarken\nhızlıca {1.1}
+AblMikeMegaphone|Megafon
+AblMikeDeath|Masa Mikrofonu
+AblMikeStand|Ayaklı Mikrofon
+AblMikeConcert|Bis
+AblMikeMegaphoneBtn|{1.1} (ilk basış)
+AblMikeDeathBtn|{1.1} (ikinci basış)
+AblMikeStandBtn|{1.1} (üçüncü basış)
+AblMikeConcertBtn|{1.1} basılı + {1.14} oynat\n(üçüncü basış)
+AblMirrorSlash|Ayna Kesiği
+AblMirrorReflect|Yansıtma Gücü
+AblMirrorMirrorBody|Ayna Beden
+AblMirrorMirrorEther|Ayna Beden - Gök
+AblMirrorMirrorRing|Ayna Beden - Halka
+AblMirrorGuard|Yansıtan Savunma
+AblUfoWhipBeam|Zincir Işın
+AblUfoSmartBeam|Akıllı Işın
+AblUfoHeatBeam|Isı Işını
+AblUfoStrongHeatBeam|Delici Isı Işını
+AblUfoDiffuseHeatBeam|Isı Topu
+AblUfoGuard|Yıldız Savunması
+AblUfoTeleport|Tanımlanamayan Uçuş
+AblUfoCatch|Gizemli Kapış
+AblUfoSmartBeamBtn|{1.1} kısa tut\nve bırak
+AblUfoHeatBeamBtn|{1.1} uzun tut\nve bırak
+AblUfoStrongHeatBeamBtn|{1.1} daha da uzun\ntut ve bırak
+AblUfoDiffuseHeatBeamBtn|{1.1} SÜPER uzun\ntut ve bırak
+AblLeafCutter|Yaprak Saldırısı
+AblLeafBarrier|Yaprak Girdabı
+AblLeafDisperse|Yaprak Saç
+AblLeafDance|Yaprak Dansı
+AblLeafHide|Yaprağa Saklan
+AblLeafAppear|Ortaya Çık
+AblLeafUpper|Yaprak Aparkat
+AblLeafUnder|Yaprak Yağmuru
+AblLeafDisperseBtn|Yaprak Girdabı\nsırasında {1.1} bırak
+AblLeafAppearBtn|Saklanırken\n{1.4}/{1.5} bırak
+AblSmashDashKick|Smash Tekmesi
+AblSmashTwinklingStar|Parlayan Yıldız
+AblSmashGuard|Kalkan
+AblSmashHammerBtn|{1.9} + {1.1} bırak
+AblSmashRollBtn|Havada {1.9} + {1.1}
+AblSmashRollHyperBtn|Havada koşarken\n{1.9} + {1.1}
+AblSmashIzunaotoshiBtn|Düşmanın yanında\n{1.11} + {1.1}
+AblMetaknightKnightBeam|Şövalye Işını
+AblMetaknightMetaSlash3|Meta Üçlü Kesik
+AblMetaknightMetaSlash100|Meta Seri Saplama
+AblMetaknightDrillSlash|Delici Kesik
+AblMetaknightSpinningKnight|Şövalye Dönüşü
+AblMetaknightMetaChopping|Meta Kes ve Sapla
+AblMetaknightUpperThrust|Yukarı Saplama
+AblMetaknightMetaSpinAttack|Meta Dönen Kesik
+AblMetaknightMachTornado|Mach Hortumu
+AblMetaknightSkyKnightSword|Gök Şövalyesi Kılıcı
+AblMetaknightMetaCondorDive|Meta Akbaba Dalışı
+AblMetaknightShuttleLoop|Mekik Döngüsü
+AblMetaknightMetaquick|{o}Hızını{/} bir süreliğine\n{o}artırır{/}. (Dokun ya da {1.2})
+AblMetaknightHealing|Yaraları iyileştirir,\n{o}sağlığı tamamen doldurur{/}.\n(Dokun ya da {1.3})
+AblMetaknightGalaxian|{o}İki yandaki düşmanlara\nbüyük hasar verir{/}!\nBu şimşek zifirî\nkaranlığı bile yarar!
+AblMetaknightGo|{o}Meta Knight{/} karması!\n{o}Ekrandaki tüm düşmanlara\nbüyük hasar verir{/}!
+AblMetaknightKnightBeamBtn|Sağlık tamken {1.1}
+AblMetaknightMetaSlash3Btn|Tepeden Kesik\nsonrası iki kez {1.1}
+AblMetaknightMetaSlash100Btn|Meta Üçlü Kesik\nsonrası {1.1}
+AblMetaknightMetaSpinAttackBtn|{1.1} basılı tut,\nsonra bırak
+AblMetaknightMachTornadoBtn|{1.1} basılı tut,\n{1.6} ile bırak
+AblMetaknightSkyKnightSwordBtn|{1.6} basılıyken {1.1}
+AblMetaknightMetaCondorDiveBtn|Havada koşarken\n{1.7} + {1.1}
+AblMetaknightMetaquickBtn|{%130}Meta Hız{%100}
+AblMetaknightHealingBtn|{%130}Şifa{%100}
+AblMetaknightGalaxianBtn|{%130}Galaxia\nKaranlığı{%100}
+AblMetaknightGoBtn|{%130}Meta\nKnightmares{%100}
+AblArmorNormalAttack|Robobot Yumruğu
+AblArmorNormalRush|Robobot Hücumu
+AblArmorNormalAbilityScan|Yetenek Tara
+AblArmorNormalAbilityReset|Yeteneği Sıfırla
+AblArmorNormalJump|Zıpla/Çift Zıpla
+AblArmorNormalDash|Robobot Koşusu
+AblArmorNormalGuard|Siper Al
+AblArmorNormalAbilityScanBtn|Yetenekli düşmanın\nyanında {1.1}
+AblArmorIceAttack|Kar Fırtınası
+AblArmorIceAttackControl|Açıyı Değiştir
+AblArmorIceAttackDash|Sürat Patencisi
+AblArmorIceLance|Tipi Mızrağı
+AblArmorIceAttackControlBtn|Kar Fırtınası + {1.14}
+AblArmorEsperAttack|Psi Yıldırımı
+AblArmorEsperAttackCharge|Psi Şimşeği
+AblArmorEsperStorm|Psi Fırtınası
+AblArmorEsperAttackChargeBtn|{1.1} uzun tut,\nsonra bırak
+AblArmorCutterAttack|Dönen Testere
+AblArmorCutterShot|Kesen Atış
+AblArmorCutterWalk|Gezgin Testere
+AblArmorCutterWay|Atış Açısını Değiştir
+AblArmorJetAttack|Seri Ateş
+AblArmorJetAttackCharge1|Füze Yağmuru
+AblArmorJetAttackCharge2|Füze Yelpazesi
+AblArmorJetLaneMove|Taklalı Uçuş
+AblArmorJetAttackCharge1Btn|{1.1} biraz uzun tut,\nsonra bırak
+AblArmorJetAttackCharge2Btn|{1.1} daha da uzun\ntut, sonra bırak
+AblArmorStoneAttack|Kaya Kıran
+AblArmorStoneRush|Kaya Hücumu
+AblArmorStoneGuard|Kaya Siperi
+AblArmorStoneAttackAir|Yer Sarsan
+AblArmorSparkAttackCharge1|Top Atışı
+AblArmorSparkAttackCharge2|Süper Top Atışı
+AblArmorSparkAttackCharge2Btn|{1.1} + {1.14} hızla\noynat, sonra bırak
+AblArmorSwordAttack|Güçlü Işın Kılıcı
+AblArmorSwordRush|Seri Işın Kesiği
+AblArmorSwordAttackAir|Çift Kılıç Dansı
+AblArmorParasolAttack|Şemsiye Hücumu
+AblArmorParasolAttackAir|Şemsiye Çakması
+AblArmorBeamAttack|Zikzak Şok
+AblArmorBeamStraight|Büyük Şok
+AblArmorBeamHigh|Hızlı Şok
+AblArmorFireAttack|Kızıl Kuyruk
+AblArmorFireHotDrop|Sıcak Damla
+AblArmorFireRedCarpet|Kırmızı Halı
+AblArmorFireAttackControlBtn|Kızıl Kuyruk + {1.14}
+AblArmorWheelDash|Turbo Hızlanma
+AblArmorWheelAccelBurst|Lastik Yakma
+AblArmorWheelLaneMove|3B Yaylı Zıplayış
+AblArmorWheelJump|Hız Patlaması
+AblArmorBombAttack|Bomba Taburu
+AblArmorBombAttackCharge|Atış Açısını Değiştir
+AblArmorMikeAttack|Yıkım Amfisi
+AblArmorMikeAttackDash|Sağlam Amfi
+AblArmorMikeToneFinale|Final
+AblArmorHalberdShot|Seri Top
+AblArmorHalberdVacuum|Enkaz Çek
+AblArmorHalberdCannon|Gezegen Yıkıcı
+AblArmorHalberdBalancer|Yelken Kanat
+AblArmorHalberdVacuumBtn|Enkaza doğru {1.1}
+AblArmorHalberdCannonBtn|Enkaz Çek,\nsonra {1.0}
+AblTiltNote1|{%115}Sistemi {o}eğmekte zorlanırsan{/}\nalt ekrandaki {o}Eğimi Sıfırla{/}\ndüğmesine dokun.{%100}
+AblTiltNote2|{%115}Sistemi {%115}{o}düz bir yere{/}{%115} koy ve kısa\nbir süre {o}hiç oynatma{%115}{%115}{/}.{%100}
+AblWheelDash|Hızlan

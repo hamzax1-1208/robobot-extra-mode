@@ -1,0 +1,31 @@
+CharaKirby|Kirby
+AbilityNormal|Kirby
+AbilityIce|Buz
+AbilityWhip|Kırbaç
+AbilityEsper|ESP
+AbilityCutter|Kesici
+AbilityCrash|Patlama
+AbilityCircus|Sirk
+AbilityStone|Taş
+AbilitySniper|Okçu
+AbilitySpark|Kıvılcım
+AbilitySleep|Uyku
+AbilitySword|Kılıç
+AbilityDoctor|Doktor
+AbilityNinja|Ninja
+AbilityParasol|Şemsiye
+AbilityHammer|Çekiç
+AbilityBeam|Işın
+AbilityFire|Ateş
+AbilityFighter|Dövüşçü
+AbilityWheel|Teker
+AbilityBomb|Bomba
+AbilityPoison|Zehir
+AbilityMike|{%88}Mikrofon{%100}
+AbilityMirror|Ayna
+AbilityUfo|UFO
+AbilityJet|Jet
+AbilityLeaf|{%90}Yaprak{%100}
+AbilitySmash|{%85}Smash Bros.{%100}
+AbilityMetaknight|{%90}Meta Knight{%100}
+AbilityHalberd|Halberd

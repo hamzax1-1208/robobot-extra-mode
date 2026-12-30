@@ -1,0 +1,69 @@
+TitleStart|Başla
+TitleBack|Çık
+LevelSelectCloseButton|Kapat
+LevelSelectUpHeader|Seviye Seçimi
+LevelSelectUpProd|Başlamak için Warp Yıldızı'na bin!
+LevelSelectUpUnlock|{r}{2.2}{/} açıldı!
+StageNameLevel1|Seviye 1
+StageNameLevel2|Seviye 2
+StageNameLevel3|Seviye 3
+LevelSelectLoHeader|Kontroller
+LevelSelectLoOpMove|{%90}Hareket{%100}
+LevelSelectLoOpTurn|Dön
+LevelSelectLoOpSwallow|Yut
+LevelSelectLoOpSquat|Çömel
+LevelSelectLoOpHover|Süzül
+LevelSelectLoOpJump|Zıpla
+LevelSelectLoOpInhale|İçine Çek
+LevelSelectLoOpVomit|Püskürt
+LevelSelectLoOpAirBall|{%85}Hava Topu{%100}
+LevelSelectLoToTitle|Başlık
+LevelSelectLoCancel|Geri
+LevelSelectLoDecide|Başla
+TutorialButtonTitle|Öğretici
+HeaderLevel1|1 - {2.1}
+HeaderLevel2|2 - {2.1}
+HeaderLevel3|3 - {2.1}
+HighScore|En İyi
+PauseButtonTitle|{%90}Duraklat{%100}
+PauseScreenText|Duraklatıldı
+LevelSelectButtonTitlePause|Çık
+RetryButtonTitlePause|Yeniden
+PauseConfirmLevelSelect|{r}Oyundan çıkıp {/}seviye\nseçimine dönülsün mü?
+PauseConfirmRetry|En baştan denensin mi?
+BonusNameTime|Süre Bonusu
+BonusNameNoDamage|Hasarsız
+BonusNameSpeed|Hızlı Bitiriş
+BonusNameCoinComp|Tüm Paralar
+BonusNameFullCombo|{%95}Kusursuz Kombo{%100}
+ResultClearTimeText|Bitiş Süresi
+ResultMaxComboText|En İyi Kombo
+ResultRankingBtnText|{1.2} Sıralama
+ResultBackBtnText|{1.2} Geri
+ResultBonusNoDamageText|Hasarsız
+ResultBonusSpeedText|Hızlı\nBitiriş
+ResultBonusCoinCompText|Tüm Paralar
+ResultBonusFullComboText|{%95}Tam Kombo{%100}
+LevelSelectButtonTitle|Seviye Seçimi
+RetryButtonTitle|Tekrar Dene
+DialogYes|Evet
+DialogNo|Hayır
+DialogOK|Tamam
+TutorialHeaderText|Öğretici
+TutorialPage1Caption1|3B Kirby!
+TutorialPage1|{R}3B bölümlerde{/}\ndüşman yen ve\n{R}yüksek puan{/} topla!
+TutorialPage2Caption1|İçine çek!
+TutorialPage2Caption1-2|Dön ve içine çek!
+TutorialPage2Caption2|Püskürt!
+TutorialPage2Caption2-2|Dön ve püskürt!
+TutorialPage2|{1.1} ile {R}içine çek{/}/{R}püskürt{/}!\n{1.1} basılı, {1.20} ile\n{R}yön değiştir{/}!
+TutorialPage3Caption1|İçine çektiğini yut!
+TutorialPage3|{1.4} veya {1.5} ile {R}çömel{/}.\nBir şeyi içine çektikten\nsonra çömelirsen onu\n{R}{R}yutarsın{R}{/}!
+TutorialPage4Caption1|Bir sürü düşmanı yen, kombo yap!
+TutorialPage4|Art arda {R}kombo {/}yap,\n{R}puanını{/} yükselt!
+TutorialPage4Attention|{%96}Yıldız mermilerini {R}boşa harcama{/}!{%100}
+TutorialPage5Caption1|Düşmanları mermiyle yen!
+TutorialPage5|{R}Delip geçen mermiyle\n{/}bir sürü düşmanı yen,\n{R}puanın{/} {R}tavan yapsın{/}!
+RankWindowLevel1|{%93}Seviye 1{%100}
+RankWindowLevel2|{%93}Seviye 2{%100}
+RankWindowLevel3|{%93}Seviye 3{%100}

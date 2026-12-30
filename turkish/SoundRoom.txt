@@ -1,0 +1,3 @@
+SceneTitleText|{%95}Müzik Kutusu{%100}
+PlayInfoText|Parça
+EndBtnText|Çık

@@ -1,0 +1,3 @@
+PushText|Bas
+SpecialBonusText|Özel Bonus
+*|=

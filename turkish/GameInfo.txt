@@ -1,0 +1,62 @@
+AbilityDropButtonTitle|{%90}Yeteneği\nBırak{%100}
+PauseButtonTitle|{%90}Duraklat{%100}
+TiltResetButtonTitle|{%80}Eğimi Sıfırla{%100}
+GuideBoardFirstIcCube|Bu nesnedeki {R}kod{/}, bossa\ngiden yoldaki {R}bariyeri\n{/}açmaya yarar!
+AssistStarWindowItemTitle|Bandana Waddle Dee
+AssistStarWindowItemText|{%85}Waddle Dee'nin eşyaları,\n{y}StreetPass{/} gibi yollarla {%85}{y}daha\niyi {%85}bir şeye{/} dönüşebilir!{%100}
+AssistStarWindowTouchTitle|Destek: Yardım Yıldızı!
+AssistStarWindowTouchText|{y}Yardım Yıldızı{/} için alt\nekrana {y}dokun{/} ya da\n{1.3} düğmesine bas!
+ArmorActionTwist|Tak
+ArmorActionRide|Bin
+ArmorActionGetOff|İn
+ArmorActionLift|Tut
+ArmorActionPutOff|{%90}Bırak{%100}
+BossNameBlocky|Blocky
+BossNameBlockyEx|Blocky 2.0
+BossNameBonkers|Bonkers
+BossNameBonkersEx|Bonkers 2.0
+BossNameDubior|Dubior
+BossNameDubiorEx|Dubior 2.0
+BossNameKingsdoo|King Doo
+BossNameKingsdooEx|King Doo 2.0
+BossNamePoisonboros|Miasmoros
+BossNamePoisonborosEx|Miasmoros 2.0
+BossNameWhispyborg|Clanky Woods
+BossNameWhispyborgEx|Clanky Woods 2.0
+BossNameHolokracko|Holo-Kracko
+BossNameHolokrackoEx|Holo-Kracko 2.0
+BossNameHolospherelowpers|Holo-Doomers
+BossNameHolospherelowpersEx|Holo-Doomers 2.0
+BossNameHoloicedragon|Holo-Ice Dragon
+BossNameHoloicedragonEx|Holo-Ice Dragon 2.0
+BossNameHologaraga|Holo-Coily Rattler
+BossNameHologaragaEx|Holo-Coily Rattler 2.0
+BossNameZankibble|Kibble Blade
+BossNameZankibbleEx|Kibble Blade 2.0
+BossNameArmorSpanner|İstilacı Zırhı
+BossNameScrewRoboGiant|Gigavolt
+BossNameScrewRoboGiant2|Gigavolt II
+BossNameHolographSystemCore|Holo Savunma API
+BossNameHolographSystemCoreEx|Holo Savunma API 2.0
+BossNameTelepatris|Telepathos
+BossNameTelepatrisEx|Telepathos 2.0
+BossNameShootingCannon|C.O.G.S.
+BossNameSusie|Susie
+BossNameSusieEx|Susie 2.0
+BossNameMetaknightborg|Mecha Knight
+BossNameMetaknightborgEx|Seri Mecha Knight
+BossNameMetaknightborgkai|Mecha Knight+
+BossNameClonededede|Dedede Klonu
+BossNameClonedededeEx|Dedede Klonu 2.0
+BossNameClonedededeWithCannon|Dedede Klonları ve D3
+BossNameClonedededeWithCannonEx|{%95}Dedede Klonları ve D3 2.0{%100}
+BossNameKaboola|Core Kabula
+BossNameSecurityservice|Güvenlik Gücü
+BossNameSecurityserviceEx|Güvenlik Gücü 2.0
+BossNameHartmann|Başkan Haltmann
+BossNameHartmannEx|Bşk. Haltmann 2.0
+BossNameMothercomputer|Star Dream
+BossNameMothercomputerEx|Star Dream Soul OS
+BossNameClonedarkmatter|Dark Matter Klonu
+BossNameGalacticknight|Galacta Knight Dönüyor
+BossNameClonesectnia|Sectonia Klonu

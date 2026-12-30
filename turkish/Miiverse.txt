@@ -1,0 +1,2 @@
+Confirm|Resmî {r}Miiverse {/}topluluğuna\ngidilsin mi?
+ParentRestrict|{r}Miiverse{/} kullanımı Ebeveyn\nDenetimi ile kısıtlanmış.

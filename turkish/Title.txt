@@ -1,0 +1,4 @@
+TitleRights|©2016 HAL Laboratory, Inc. / Nintendo
+PressHome|{%92}HOME Menüsü'ne dönmek için {1.15}{%100}
+PressStartPre|BAŞLA
+PressStartPost|

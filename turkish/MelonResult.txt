@@ -1,0 +1,26 @@
+ExpText|Tecrübe
+ClearTimeText|Bitiş Süresi
+BonusTextBossKill|Boss Bonusu
+BonusTextSpeedClear|Hız Bonusu
+BonusTelopTextClearTime|+ Bitiş Süresi {2.1}:{2.1}{2.1}.{2.1}{2.1}
+BonusTelopTextBossKill|+ Boss Bonusu {2.1}
+BonusTelopTextSpeedClear|+ Hız Bonusu {2.1}
+NextButtonText|İleri
+ExitButtonText|Görev Seç
+LastSlayer|Son Darbe
+AllMember|Herkes!
+LevelUpExp|{2.1} {r}tecrübe{/} kazandın!
+LevelUpLevel|{r}Seviye{/} {2.1} oldun!
+LevelUpHP|{r}Sağlık {/}{2.1} arttı!
+LevelUpAttack|{r}Saldırı {/}{2.1} arttı!
+LevelUpRecovery|{r}İyileştirme {/}{2.1} arttı!
+LevelUpMeteor|{r}Takım Meteoru gücü {/}{2.1} arttı!
+LevelUpOther1|Moral {2.1} arttı! (Pek bir işe yaramıyor.)
+LevelUpOther2|{%95}Nezaket {2.1} arttı! (Pek bir işe yaramıyor.){%100}
+LevelUpOther3|{%90}Göz parıltısı {2.1} arttı! (Pek bir işe yaramıyor.){%100}
+LevelUpOther4|{%95}Tombulluk {2.1} arttı! (Pek bir işe yaramıyor.){%100}
+LevelUpOther5|{%95}Al yanaklar {2.1} arttı! (Pek bir işe yaramıyor.){%100}
+LevelUpOther6|{%95}Takım ruhu {2.1} arttı! (Pek bir işe yaramıyor.){%100}
+LevelUpMaximum|{r}En yüksek seviyeye{/} ulaştın!
+LevelUpJobMaster|Rolünün {r}en büyük ustası {/}doğdu!
+BonusTextNetwork|{r}Kablosuz oyun bonusu{/}: {r}Daha çok TP{/} kazandın!

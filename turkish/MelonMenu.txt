@@ -1,0 +1,118 @@
+HeaderLoQuestText|Görev Seç
+HeaderLoJobForMyPlayerText|Rolünü seç.
+HeaderLoJobForAnotherPlayerText|{%90}Arkadaşına rol seç.{%100}
+HeaderLoMemberText|Takım Üyeleri
+BackBtnText|Geri
+BackBtnNetText|Çık
+QuestBtnText|Görev
+ResultHeaderText1|Görev 1
+ResultHeaderText2|Görev 2
+ResultHeaderText3|Görev 3
+ResultHeaderText4|Görev 4
+ResultHeaderText5|Görev 5
+ResultHeaderText6|Görev EX
+HeaderUpText|Takım Görevi
+BossLevelText|Zorluk
+BestScoreText|En Yüksek TP
+BossNameText1|Gigant Edge
+BossNameText2|Mr. Frosty
+BossNameText3|Whispy Woods
+BossNameText4|Pyribbit
+BossNameText5|Landia
+BossNameText6|Landia EX
+BossBywordText1|Çelik Asker
+BossBywordText2|Buz Canavarı
+BossBywordText3|Kadim Ağaç
+BossBywordText4|Alevli Kurbağa
+BossBywordText5|Koruyucu Melek
+BossProfileText1|Omuz omuza savaşın!\nOrmanda saklanan Çelik\nAsker'i birlikte alt edin!
+BossProfileText2|Mehtaplı gölde dolaşan\nvahşi Buz Canavarı'nı\ndize getirin!
+BossProfileText3|Eski harabelerde yaşayan\nKadim Ağaç'ı devirin.\nAma kurtlara ve düşen\nelmalara dikkat!
+BossProfileText4|Dev Alevli Kurbağa mı?!\nÇabuk! Yanardağa geri\nzıplamadan önce\nhaddini bildirin!
+BossProfileText5|Dağın zirvesinde kara\nbulutlar dolaşıyor...\nDört başlı Koruyucu\nMelek'e karşı hazır olun!
+BossProfileText6|Dört başlı Koruyucu\nMelek yeryüzüne indi ve\ngerçek gücünü gösterdi!\nOnu durdurmak size bağlı!
+JobBtnNameText1|Kılıç Ustası
+JobBtnNameText2|{%95}Işın Büyücüsü{%100}
+JobBtnNameText3|{%97}Çekiç Lordu{%100}
+JobBtnNameText4|{%98}Dr. Şifacı{%100}
+JobNameText3|{%97}Çekiç Lordu{%100}
+JobNameText4|{%95}Doktor Şifacı{%100}
+JobBywordText1|Kılıcın kahramanı!
+JobBywordText2|Zamanın büyücüsü!
+JobBywordText3|Çok güçlü bir savaşçı!
+JobBywordText4|Çok bilgili bir hekim!
+JobLevelText|Seviye
+JobTotalExpText|TP
+JobParamHpText|Sağlık
+JobParamAtkText|Saldırı
+JobParamCureText|İyileştirme
+JobParamMeteorText|{%87}Takım Meteoru{%100}
+JobNextLevelExpText|Sonraki
+JobNextLevelExpFullText|Son!
+MemberCheckHeadText|Başlamak için {r}Yola Çık{/}!
+MemberCheckBodyText|Herkes rolünü seçince\ngöreve başlayın!
+MemberCheckBodyTextWithAI|{r}Takım arkadaşlarının rolünü{/}\nde değiştirebilirsin! Hazır\nolunca yola çık!
+MemberCheckDecideBtnText|Yola Çık
+OperationBtnText|Kontroller
+MemberBtnLevelText|{%88}Seviye{%100}
+MemberBtnJobText1|Kılıç\nUstası
+MemberBtnJobText2|{%95}Doktor\nŞifacı{%100}
+MemberBtnJobText3|Çekiç\nLordu
+MemberBtnJobText4|{%84}Işın\nBüyücüsü{%100}
+ConfirmDialogYesBtnText|Evet
+ConfirmDialogNoBtnText|Hayır
+ConfirmDialogWindowText|Göreve çıkmaya\n{r}hazır mısın{/}?
+TitleEndBtnText|Çık
+TitleSingleBtnText|Takım Görevi
+TitleMultiBtnText|{%96}Kablosuz Görev{%100}
+TitleHeaderLoText|Oyun Modu
+TipsSword1HeaderText|Kılıç Ustası: Özel Hamle
+TipsSword1BodyText|{1.1} düğmesini basılı tut ve\n{y}Dönen Kesik{/} için güç topla!\nÜç güç kademesi var!
+TipsHammer1HeaderText|Çekiç Lordu: Özel Hamle
+TipsHammer1BodyText|{1.6}+{1.1} düğmesini basılı tut ve\n{y}Alev Çekici{/} için güç topla!\nÜç güç kademesi var!
+TipsDoctor1HeaderText|Doktor Şifacı: Özel Hamle
+TipsDoctor1BodyText|{1.1} düğmesini basılı tut ve\n{y}Şifa Alanı{/} için güç topla!\nÜç güç kademesi var!
+TipsBeam1HeaderText|Işın Büyücüsü: Özel Hamle
+TipsBeam1BodyText|{1.1} düğmesini basılı tut, zamanı\ndurduran {y}Zaman Işını{/} için güç\ntopla! Üç güç kademesi var!
+TipsSword2HeaderText|Kılıç Ustası: Kalkan Gücü
+TipsSword2BodyText|{1.4}/{1.5} ile {y}Kahraman Kalkanı{/}'nı aç!\nTakım arkadaşlarını kalkanın\niçinde koru!
+TipsLithographHeaderText|Güç Tabletleri
+TipsLithographBodyText|Bir düşmana durmadan saldırırsan\ntakımın için {y}Güç Tabletleri\n{/}kazanabilirsin.
+TipsMeteorHeaderText|Takım Meteoru
+TipsMeteorBodyText|Yeterince Güç Tableti toplayınca\n{y}Takım Meteoru{/} gelir! Düşmanlara\nçok büyük hasar verir!
+TipsReviveHeaderText|Diriltme Büyüsü
+TipsReviveBodyText|Yere serilen bir arkadaşının\nyanına git ve {1.3} ile\n{y}diriltme {/}büyüsü yap!
+TipsMultiPlayHeaderText|Kablosuz Görev
+TipsMultiPlayBodyText|{y}Kablosuz Görev {/}modunda oyna,\n{y}ek tecrübe puanı{/} kazan!
+TipsMouthFeedHeaderText|Yemeğini Paylaş
+TipsMouthFeedBodyText|Yiyecek al ve bir arkadaşına\n{y}yedir{/}, böylece sağlığı\nyenilensin!
+TipsGuardHeaderText|{1.4}/{1.5} Savunma
+TipsGuardBodyText|{1.4}/{1.5} ile düşman saldırılarına\nkarşı {y}savun{/}!
+TipsJustGuardHeaderText|Kusursuz Savunma
+TipsJustGuardBodyText|Saldırıdan hemen önce savun,\n{y}Kusursuz Savunma{/} yap!
+UnlockDialogQuest2Text|{r}Görev 2{/} açıldı!
+UnlockDialogQuest3And4Text|{r}Görev 3{/} ve {r}4 {/}açıldı!
+UnlockDialogQuest5Text|{r}Görev 5{/} açıldı!\nSon savaşa hazırlan!
+UnlockDialogQuestExText|{r}Görev EX {/}açıldı.\nAsıl son savaştan zaferle\nçıkabilecek misin?
+UnlockDialogCPSingleText|Kahramanlıklarını duyan {r}bir\narkadaş takıma katıldı{/}!
+UnlockDialogCPSingleCompleteText|Kahramanlıklarını duyan {r}bir\narkadaş takıma katıldı!\n{/}Takımın artık tamam!
+UnlockDialogCPDoubleCompleteText|Kahramanlıklarını duyan {r}iki\narkadaş takıma katıldı!\n{/}Takımın artık tamam!
+UnlockDialogOKBtnText|İleri
+ClientWaitText|Takım bekleniyor...\n({1.1}: Geri dön)
+ClientWaitQSelText|{%90}Görev seçimi bekleniyor...{%100}
+NetHeaderUpText|Kablosuz Görev
+NetGroupSearchTitle|Bir takıma katıl.
+NetGroupSearchExplain|Yeni bir takım için\n{r}Takım Kur{/} seçeneğini seç.
+NetGroupWaitEntryTitle|Takım arkadaşı aranıyor!
+NetGroupWaitEntryExplain|Oyunu olmayanlar HOME\nMenüsü'nden {r}İndirip Oyna\n{/}ile katılabilir.
+NetGroupWaitEntryExplainDLApp|İndirip Oyna'dan önce\nsistemini {r}güncellemen{/}\ngerekiyor.
+NetGroupWaitCommonLo|Lütfen bekle...
+NetGroupWaitWithCancelLo|Lütfen bekle...\n({1.1}: Geri dön)
+NetGroupMakeGroupText|Takım Kur
+NetGroupCloseGroupText|Onayla
+NetErrorDefaultText|Bir {r}iletişim hatası\n{/}oluştu. Başlık ekranına\ndönülüyor.
+NetErrorDefaultTextDLP|Bir iletişim hatası oluştu.\nHOME Menüsü'ne dönmek için\n{1.15}HOME düğmesine bas.
+NetErrorWirelessOffText|{r}Kablosuz iletişim{/}\n{r}açık{/} olmalı.
+NetEndConfirmDialogWindowText|{r}Oyundan çıkıp {/}başlık\nekranına dönülsün mü?\n(Takım dağılacak.)
+NetQuestDecideConfirmDialogWindowText|{r}{2.2}{/}\nseçilsin mi?
+NetQuestCancelledText|Görev sona erdi.

@@ -1,0 +1,4 @@
+# the versions the mod was tested with
+numpy==2.6.0
+pillow==13.0.0
+keystone-engine==0.9.2

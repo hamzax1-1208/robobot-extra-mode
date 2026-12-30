@@ -1,0 +1,40 @@
+TitleNewGameBtn|Yeni Macera
+TitleStartBtn|Başla
+TitleContinueBtn|Devam Et
+TitleBestTimeBtn|En İyi Süre
+TitleBackBtn|Geri
+TitleEndBtn|Çık
+TutorialTitleTextP1|Meta Knightmare Geri Döndü!
+TutorialMainTextP1|{%95}Meta Knight'la bu {o}zamana\nkarşı yarışta {/}oyna. Daha az\n{o}iyileştirici eşya{/} bulursun!{%100}
+TutorialTitleTextP2|Özel Saldırıları Kullan!
+TutorialMainTextP2|{o}Özel saldırılar{/} için\nDokunmatik Ekran'daki\n{o}simgelere dokun{/}!
+TutorialTitleTextP3|Yeni Bosslar, Çetin Düşmanlar
+TutorialMainTextP3|Kirby {o}uyurken{/} sen {o}yeni\nbosslarla{/} ve {o}daha çetin\ndüşmanlarla{/} savaş!
+ExplainText|{Y}StreetPass{/} ile {Y}süreleri{/}\nkarşılaştır! Rakiplerini\ngeç ve {Y}StreetPass\nzaferi{/} topla!
+ResetText|{1.2} Kayıtları Sil
+LvText|Sv
+LevelResultClearTimeText|Bitiş Süresi
+LevelResultBestTimeText|En İyi Süre
+LevelResultTotalTimeText|Toplam
+LevelResultNextStageBtn|İleri
+BestTimeMyHeaderText|{%85}En İyi Süreler{%100}
+BestTimeClearTimeText|Bitiş Süresi
+BestTimeRivalHeaderText1|{%85}StreetPass Süresi{%100}
+BestTimeRivalHeaderText2|{%80}En İyi StreetPass Süresi{%100}
+BestTimeBackBtn|Geri
+BestTimeWinCountText|StreetPass zaferi: 
+BestTimeDeleteDialogText1|Kayıtların silinip {r}Meta\nKnightmare sıfırlansın mı{/}?\n{%90}(StreetPass verileri silinmez.)\n{%100}
+BestTimeDeleteDialogYes|{q}Sil{/}
+BestTimeDeleteDialogNo|İptal
+BestTimeDeleteDialogText2|Bu veriler silinince geri\ngetirilemez. {r}Silmek\nistediğinden emin misin{/}?
+GameResultNewRecordText|Yeni
+GameResultBestTimeText|En İyi
+ScreenLoPointText|{%85}puan{%100}
+ScreenLoTimeLookText|Süreyi\nGör
+ScreenLoPauseText|{%82}Duraklat{%100}
+ScreenLoTimeBackBtn|{%90}Kapat{%100}
+ScreenLoMetaquickText|Meta\nHız
+ScreenLoHealingText|Şifa
+ScreenLoGalaxianText|Galaxia\nKaranlığı
+ScreenLoGoText|{%85}Meta\nKnightmares{%100}
+SaveSwitchDialogText|Bir dahaki sefere {r}Devam Et{/}\nseçeneğiyle buradan\nbaşlayabilirsin.

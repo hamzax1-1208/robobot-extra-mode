@@ -1,0 +1,93 @@
+# names of characters, enemies and games stay
+*|=
+K102|Kral Dedede
+Yume00|Yıldız Asalı Kirby
+K6403|Kral Dedede
+K6404|Ribbon Simgesi
+K6405|Kristal Simgesi
+Yumedx00|Yüzen Kirby
+Yumedx04|Maxim Domatesi
+Yumedx05|Yıldız Asası
+Air02|Azami Hız
+Air03|Güç Toplama
+Air04|Dönüş
+Air05|Sahte Ağırlık
+Kagami00|Telefondaki Kirby
+Touch00|Kirby Topu
+Touch01|Waddle Dee Topu
+Touch02|Waddle Doo Topu
+Touch03|Meta Knight Topu
+Touch04|Dedede Topu
+Usdx00|Savunan Kirby
+Usdx04|Denizci Waddle Dee
+Usdx05|Maskeli Dedede
+Atsumete00|Çifte Kirby
+Atsumete03|Kavun
+Kwii03|Ultra Kılıç
+Kwii05|Kral Dedede
+Tdx00|Hipernova
+Tdx01|Kraliçe Sectonia
+Tdx03|Gök Halkı
+Tdx04|Kral Dedede Simgesi
+Tdx05|Kirby (3B Warp Yıldızı)
+Denz00|Deluxe Logosu
+Denz01|Kral Dedede (Tef)
+Fighterz00|Deluxe Logosu
+Fighterz01|Takım Topu
+Nows00|Kirby Karalaması
+Nows01|Kral Dedede Karalaması
+Nows02|Meta Knight Karalaması
+Nows03|{%90}Bandana Waddle Dee Karalaması{%100}
+Nows04|Waddle Doo Karalaması
+Nows05|Taranza Karalaması
+Nows06|Daroach Karalaması
+Nows07|Magolor Karalaması
+Nows08|Çizgi Roman Kirby
+Nows09|Çizgi Roman Dedede
+Nows10|Çizgi Roman Meta Knight
+Nows11|{%87}Çizgi Roman Bandana Waddle Dee{%100}
+Nows16|Kirby Dişlisi
+Nows17|Kral Dedede Dişlisi
+Nows18|Meta Knight Dişlisi
+Nows19|Waddle Dee Dişlisi
+Nows20|Robobot Zırhı Dişlisi
+Nows21|Kirby Amblemi
+Nows22|Alet Simgesi
+Nows23|Kirby Madalyası
+Nows24|Kral Dedede Madalyası
+Nows25|Meta Knight Madalyası
+Nows26|{%95}Bandana Waddle Dee Madalyası{%100}
+Nows28|Başkan Haltmann
+Nows29|Haltmann Works Logosu
+Nows32|Çizgi Roman Whispy Woods
+Nows33|Çizgi Roman Kracko
+Kanji00|"Yıldız" Kanjisi
+Kanji01|"Şeytan" Kanjisi
+Kanji02|"Kral" Kanjisi
+Kanji03|"Sahte" Kanjisi
+Kanji04|"Büyük" Kanjisi
+Kanji05|"Çelik" Kanjisi
+Kanji06|"Kara" Kanjisi
+Kanji07|"Deniz" Kanjisi
+Kanji08|"Gök" Kanjisi
+Kanji09|"Rüya" Kanjisi
+Kanji10|"Pınar" Kanjisi
+Kanji11|"Ayna" Kanjisi
+Kanji12|"İnsan" Kanjisi
+Kanji13|"Ruh" Kanjisi
+Number00|0 Rakamı
+Number01|1 Rakamı
+Number02|2 Rakamı
+Number03|3 Rakamı
+Number04|4 Rakamı
+Number05|5 Rakamı
+Number06|6 Rakamı
+Number07|7 Rakamı
+Number08|8 Rakamı
+Number09|9 Rakamı
+Etc03|"Pembe Top" Kanjisi
+Etc04|Yıldız Simgesi
+Etc06|Meta Knight Simgesi
+Etc10|Müzik Simgesi
+Etc11|Kalp Simgesi
+GameNameSpecial|Özel

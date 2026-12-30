@@ -1,0 +1,20 @@
+WMapHelpLvIn|Gir
+LvMapStagePanelBossText|Boss
+LvMapToWorldText|{%85}Dünya Haritası{%100}
+LvMapDialogBossStageOpen|{o}Kod Küpleri {/}güvenlik\nduvarını kapattı:\n{o}Bossa giden yol{/} açık!
+LvMapDialogExStageOpen|{o}{2.1} {/}Kod Küpü topladın\nve bir {o}EX Bölümü{/} açtın!
+LvMapDialogCanNotEnterBossStage|-ERİŞİM ENGELLENDİ-\n{o}Daha çok Kod Küpü gerek{/}.\nHaydi, {o}bu bölgede{/} ara!
+LvMapDialogNewAreaOpen|Düşman üssünü yok ettin!\n{o}Sonraki bölgenin{/} yolu\nartık açık!
+LvMapIcCubeCompleteText|Gezegendeki bütün\n{o}Kod Küpleri'ni {/}topladın!
+WMapAbilityRoomOpenDialogText|{o}Yetenek Test Alanı\n{/}açıldı! Onu Bölge 6'da\nbulabilirsin!
+LvMapAbilityRoomOpenDialogText|{o}Yetenek Test Alanı\n{/}açıldı! Kopya Yetenekleri'ni\ndenemenin tadını çıkar!
+LoScreenPauseBtn|{%90}Duraklat{%100}
+LoScreenExitBtnWMap|Mod\nSeçimi
+LoScreenExitBtnLvMap|Dünya\nHaritası
+LoScreenIcCubeBtn|{%80}Kod Küpleri{%100}
+LoScreenStickerBtn|{%80}Çıkartmalar{%100}
+IcCubeListBackBtn|Geri
+IcCubeListPanelExText|EX
+LastDialogTextB|Bölge 6'daki\nbosslarla savaş!
+LastDialogTextT|{%83}Bölge 7'de Star Dream\nile savaş!{%100}
+LvMapAbilityRoomText|{%62}Yetenek Test Alanı{%100}

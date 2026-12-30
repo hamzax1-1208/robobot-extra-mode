@@ -1,0 +1,40 @@
+EndButton|Geri
+ExitButton|Çık
+CommonBestTimeRound|Raunt {2.1}
+TitleGameStartButton|Başla
+TitleRankingButton|Sıralama
+RankingUpDeleteText|{1.2} Kayıtları sil
+RankingLoPageText|{o}StreetPass{/} ile en iyi\nsüreni {o}paylaş{/}! Kaç tane\n{o}StreetPass zaferi{/}\nkazanabilirsin?
+RankingLoHeaderText|StreetPass zaferi:
+RankingLoCountText|
+RankingLoDeleteDialogText1|Kayıtların silinip {r}Arena\nsıfırlansın mı{/}?\n{%90}(StreetPass verileri silinmez.){%100}
+RankingLoExDeleteDialogText1|Kayıtların silinip {r}Gerçek\nArena sıfırlansın mı{/}?\n{%90}(StreetPass verileri silinmez.){%100}
+RankingLoDeleteDialogText2|Silinen kayıtlar geri\ngelmez. {r}Emin misin{/}?
+RankingLoDeleteDialogYes|{q}Sil{/}
+RankingLoDeleteDialogNo|İptal
+GameClearLoText|Sıralama
+GameOverLoRetryButton|Tekrar Dene
+GameOverUpMessage01|Bir dahaki sefere...
+GameOverUpMessage02|Sakın pes etme!
+GameOverUpMessage03|Çok yaklaştın!
+BossRestText|{%86}Kalan:{%100}
+BossName01|Clanky Woods
+BossName02|Holo Savunma API
+BossName03|Susie
+BossName04|Ara Boss Karması 1
+BossName05|Mecha Knight
+BossName06|Dedede Klonu
+BossName07|C.O.G.S.
+BossName08|Ara Boss Karması 2
+BossName09|Mecha Knight+
+BossName10|Başkan Haltmann
+BossName11|Star Dream
+BossNameEx01|Clanky Woods 2.0
+BossNameEx02|{%95}Holo Savunma API 2.0{%100}
+BossNameEx03|Susie 2.0
+BossNameEx05|Seri Mecha Knight
+BossNameEx06|Dedede Klonu 2.0
+BossNameEx07|C.O.G.S.\nCore Kabula
+BossNameEx09|Bşk. Haltmann 2.0
+BossNameEx10|Dark Matter Blade\nSectonia Klonu
+BossNameEx11|{%90}Galacta Knight Dönüyor{%100}

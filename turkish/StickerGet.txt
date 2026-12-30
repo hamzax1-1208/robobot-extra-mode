@@ -1,0 +1,7 @@
+MessageWindowGetText|Çıkartma buldun:\n{o}{2.2}{/}!
+MessageWindowRareGetText|{o}Nadir{/} çıkartma buldun:\n{o}{2.2}{/}!
+MessageWindowGetText3Line|Çıkartma\nbuldun:\n{o}{2.2}{/}!
+MessageWindowRareGetText3Line|{o}Nadir çıkartma:\n{2.2}{/}!
+MessageWindowSpecialGetText|{o}Nadir tamamlama çıkartması{/}:\n{o}{2.2}{/}!
+MessageWindowCongratulateText|{o}{2.1} farklı {/}çıkartma\ntopladın!
+MessageWindowCompleteText|{o}{o}{2.1} {o}çıkartma toplandı{/}!\nHer çıkartmadan en az\nbir tane topladın!

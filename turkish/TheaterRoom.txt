@@ -1,0 +1,25 @@
+HeaderText|Sinema
+EndBtnText|Çık
+MovieOpening|İlk Temas
+MovieEnding|Hayata Dönüş
+StepDemoArmorAppear|Metal İstilası
+StepDemoArmorRide|Robobot Zırhı Devrede!
+StepDemoBoss01|Makineleşmenin Kurbanı
+StepDemoBoss02|Kadim Savaş Programı
+StepDemoBoss03|Yönetici Asistanı Susie
+StepDemoBoss04|Baştan Aşağı Yenileme
+StepDemoBoss05|Sahte Kral
+StepDemoBoss06|{%95}Başkanın Ofisinde Düello{%100}
+StepDemoBoss07|Benim Adım Haltmann
+StepDemoBoss08|Kıyamet Dileği
+StepDemoBoss09|Lütfen... Durdur Onu...!
+StepDemoBoss11|Bir Yıldız Doğuyor
+StepDemoBoss13|Son Bir Atış
+StepDemoBoss14|Karanlık Gökkuşağı Hırsızı
+StepDemoBoss15|Zarif Meç Dansı
+StepDemoBoss16|Zaman Yolcusu Ak Şövalye
+StepDemoBoss17|KALPSİZ MAKİNE
+StepDemoComplete|{%95}Özel Gösteri Videosu{%100}
+StaffCreditSimple|Yapım Ekibi
+StaffCreditNormal|Final
+StaffCreditExtra|Gizli Final

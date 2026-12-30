@@ -1,0 +1,7 @@
+CreateFile|{R}Kayıt{/} oluşturuluyor...\nLütfen bekle.
+CreateFileSuccess|{R}Kayıt verisi{/} oluşturuldu.
+RecreateFile|{R}Kayıt verisi{/} yeniden\noluşturuluyor... Bekle.
+RepairData|{R}Kayıt verisi {/}bozulmuş.\nYeni veri oluşturulurken\nlütfen bekle...
+ErrorOccured|Bir {R}hata {/}oluştu.
+IsExecFormat|{R}Kayıt verisi{/} yeniden\noluşturulsun mu?
+MiiDBFormatted|{R}Mii Maker {/}için {R}kayıt verisi\n{/}bozulmuştu. Yeni veri\noluşturuldu.

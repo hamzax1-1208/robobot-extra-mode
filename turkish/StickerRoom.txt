@@ -1,0 +1,18 @@
+HeaderText|{%92}Çıkartma Odası{%100}
+RotateText|{1.4}{1.5}Döndür 
+ResetText|{1.4}{1.5}Döndür {1.2}Kaldır
+ChangeText|{1.3}Robobot Değiştir {1.4}{1.5}Döndür
+ChangeAndResetText|{1.3}Robobot {1.4}{1.5}Döndür {1.2}Kaldır
+GameCoinBtnText|{%90}Oyun Parası{%100}
+ResetBtnText|{%95}Temizle{%100}
+StickModeText|Hangi taraf?
+ViewModePanelText|{1.0}{%50} {%76}Yapıştır{%100}
+BackBtnText|Geri
+NoStickerDialogText|{r}Henüz hiç çıkartman yok{/}.\nOnları bölümlerde bul!
+ResetDialogText|Tüm çıkartmalar\nkaldırılsın mı?
+ConfirmOneCountStickerDialogText|Bu çıkartmadan {r}yalnızca\nbir tane {/}var. Buraya\ntaşınsın mı?
+GameCoinDialogMainText|{r}Üç Oyun Parası{/} ile {r}bir{/}\n{r}çıkartma{/} alabilirsin.\nOyun Parası kullanılsın mı?
+GameCoinDialogRemainCount|Kalan: {2.1}
+GameCoinDialogNotEnoughText|Yeterli Oyun Paran yok.\nBir takas için {r}üç para{/}\ngerekiyor.
+GameCoinDialogAlreadyExchangedText|En fazla{r} beş kez{/} takas\nyapabilirsin. Daha fazlası\niçin {r}bölüm oyna{/}.
+HintMessage|İpucu:\n{2.1} - {2.1}

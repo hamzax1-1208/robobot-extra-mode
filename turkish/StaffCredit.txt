@@ -1,0 +1,46 @@
+# names stay
+*|=
+Staff|YAPIM EKİBİ
+GeneralDirector|GENEL YÖNETMEN
+SequenceDirector|SAHNE YÖNETMENİ
+LevelDesignDirector|{%88}BÖLÜM TASARIMI YÖNETMENİ{%100}
+LevelDesign|BÖLÜM TASARIMI
+SectionDirector|KISIM YÖNETMENLERİ
+ProgramDirector|{%93}PROGRAMLAMA YÖNETMENİ{%100}
+LeadProgramming|BAŞ PROGRAMCILAR
+LeadActionProgramming|{%90}BAŞ AKSİYON PROGRAMCISI{%100}
+Programming|PROGRAMLAMA
+DesignDirector|TASARIM YÖNETMENİ
+LeadDesign|BAŞ TASARIMCILAR
+Design|TASARIM
+LeadMotifDesign|BAŞ MOTİF TASARIMCISI
+MotifDesign|MOTİF TASARIMI
+LeadUIDesign|{%95}BAŞ ARAYÜZ TASARIMCISI{%100}
+UIDesign|ARAYÜZ TASARIMI
+Movie|FİLM
+LeadSound|BAŞ SES TASARIMCISI
+Sound|SES
+VoiceActor|SESLENDİRME
+TeamSupport|EKİP DESTEĞİ
+PublicRelations|HALKLA İLİŞKİLER
+ArtWork|ÇİZİMLER
+ManualEditing|KILAVUZ DÜZENLEME
+Testing|TEST
+TechnicalSupport|TEKNİK DESTEK
+SpecialThanks|ÖZEL TEŞEKKÜRLER
+SuperVisor|DANIŞMANLAR
+ManagingDirector|İDARİ YÖNETİCİ
+ProjectManagement|PROJE YÖNETİMİ
+CoProducer|ORTAK YAPIMCI
+Producer|YAPIMCILAR
+GeneralProducer|GENEL YAPIMCILAR
+ExecutiveProducer|YÖNETİCİ YAPIMCI
+NOALocalizationManagement|{%80}NOA YERELLEŞTİRME YÖNETİMİ{%100}
+NOALocalization|NOA YERELLEŞTİRME
+NOAProductTesting|NOA ÜRÜN TESTİ
+NOAProductTesting_11|ÜRÜN TESTİ TEKNİSYENLERİ
+LocalisationProducer|{%75}NOE YERELLEŞTİRME YAPIMCILARI{%100}
+EuropeanTranslation|NOE ÇEVİRİ
+EuropeanQualityAssurance|NOE KALİTE GÜVENCESİ
+ScoreText|Puan
+BestScoreText|{%100}En İyi{%100}

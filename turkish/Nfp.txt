@@ -1,0 +1,30 @@
+AskTouch|{r}amiibo {/}çekerek Kopya\nYeteneği kazanabilirsin!\n{r}amiibo çekilsin mi{/}?
+AskTouchMetaGo|{r}amiibon {/}sana eşya\nverecek! {r}Kullanılsın mı{/}?
+Reading|Okunuyor...
+Canceling|İptal ediliyor...
+ConnectNfcReader|{r}Nintendo 3DS NFC\nOkuyucu/Yazıcı{/}'yı bağla.\n\n{1.1} İptal
+TouchLowerScreen|{r}Dokunmatik Ekran{/}'a\nbir amiibo dokundur.\n\n{1.1} İptal
+TouchNfcReader|{r}NFC okuyucu/yazıcıya{/}\nbir amiibo dokundur.\n\n{1.1} İptal
+CopiedAbility|{o}{2.3}{/} çekildi ve\n{o}{2.5}{/} yeteneği kopyalandı.
+CopiedSurprisingAbility|{o}{o}{2.4}{o} {/}çekildi ve\n{o}{2.5}{/} yeteneği kopyalandı!
+CopiedSpecialAbility|{o}{2.4} {/}çekildi ve özel{o}\n{2.5} {/}yeteneği kopyalandı!
+CopiedAbilitySpecialDesign|{o}{2.4}{/}{o} {/}çekildi ve {o}özel{/}\n{o}{2.5}{/} yeteneği kopyalandı!
+CopiedAbilitySpecialColor|{o}{2.4} {/}çekildi ve {o}renkli{/}\n{o}{2.5}{/} yeteneği kopyalandı!
+CopiedRandomAbility|Bir amiibo çekildi ve{o}\n{/}rastgele {o}{2.5}\n{/}yeteneği kopyalandı!
+GotItemMetaGo|{o}{2.3} {/}amiibosundan\nbir {o}eşya {/}aldın!
+GotItemMetaGoUnknown|Bir amiibodan {o}eşya {/}aldın!
+ErrorNotSupported|{r}amiibo{/} okunamadı.
+ErrorInvalidFormatVersion|Bu {r}amiibo {/}desteklenmiyor.
+ErrorOther|Bir {r}hata {/}oluştu.
+ErrorUpdateRequired|{r}NFC okuyucu/yazıcı\n{/}{r}güncellenmeli{/}.\n{r}Güncellensin mi{/}?
+ErrorWifiOff|Devam etmeden önce\n{r}kablosuz iletişimi{/} {r}aç{/}.
+ErrorIrFunction|{r}Kızılötesi iletişim hatası\noluştu{/}. Sistemi yeniden\nbaşlatıp tekrar dene.
+ErrorNfcTarget|{r}NFC okuyucu/yazıcı{/} ile\niletişim kurulamadı.\n{r}NFC okuyucu/yazıcıyı{/}\nkapatıp tekrar dene.
+InquiryInfomation|Sorun sürerse Kullanım\nKılavuzu'na bak ya da\nNintendo Müşteri\nHizmetleri'ne başvur.
+NoticeLimitation|Her bölümde en fazla {r}{2.1} kez{/}\n{r}amiibo çekebilirsin{/}.\nTekrar denemeden önce\n{r}bölümü {/}bitir.
+NoticeLimitationMetaGo|Her kayıt noktasında\n{r}amiibolardan {2.1} kez\n{/}eşya alabilirsin. Önce bir\n{r}kayıt noktasına {/}ulaş.
+NoticeLimitationArena|Her denemede yalnızca\n{r}{2.1} kez amiibo çekebilirsin{/}.\n{r}Sonraki denemede {/}bu{r}\namiiboyu{/} kullanabilirsin.
+NoticeUsedTag|Bu {r}amiibodan{/} zaten bir\nyetenek kopyaladın. Bölümü\n{r}bitirince {/}onu yeniden\nkullanabilirsin.
+NoticeUsedTagMetaGo|Bu {r}amiibodan{/} zaten bir\neşya aldın. Bir {r}kayıt\nnoktasına{/} ulaşınca onu\nyeniden kullanabilirsin.
+NoticeUsedTagArena|Bu {r}amiibodan{/} zaten bir\nyetenek kopyaladın.\n{r}Sonraki denemede{/} onu\nyeniden kullanabilirsin.
+DialogNext|İleri

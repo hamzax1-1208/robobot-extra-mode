@@ -1,0 +1,6 @@
+DialogYes|Evet
+DialogNo|Hayır
+DialogOK|Tamam
+SaveInfoMessage|Kayıt...
+TitleRights|©2016 HAL Laboratory, Inc. / Nintendo
+SkipText|GEÇ

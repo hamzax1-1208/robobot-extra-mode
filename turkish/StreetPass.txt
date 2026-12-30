@@ -1,0 +1,12 @@
+BoxFull1|{r}StreetPass {/}verisi\noluşturulamıyor.
+BoxFull2|Sistem Ayarları'ndaki\n{r}StreetPass Yönetimi{/}\nbölümünden bir {r}StreetPass\n{/}yuvası boşalt.
+CreateEnd|{r}StreetPass {/}verisi\noluşturuldu.
+CreateEnd2|{r}StreetPass{/}, bu yazılım\nkapalıyken bile etkin\nkalır.
+CreateNotifyMii1|{r}StreetPass {/}açıkken {r}bu yolla\n{/}karşılaştığın {r}oyuncular\n{/}sana eşya ve çıkartma\ngetirir!
+CreateSelect|Bu yazılım için {r}StreetPass{/}\nverisi oluşturulsun mu?
+DeleteEnd|Bu yazılım için {r}StreetPass{/}\ndevre dışı bırakıldı.
+DeleteSelect|Bu yazılım için {r}StreetPass{/}\ndevre dışı bırakılsın mı?
+ErrorNotAgreeEula|{r}StreetPass{/} kullanmak için\nen son Nintendo 3DS Hizmeti\nKullanıcı Sözleşmesi'ni\nkabul etmelisin.
+ErrorParentalControl|{r}StreetPass{/} şu anda {r}Ebeveyn\nDenetimi {/}ile kısıtlanmış\nve kullanılamıyor.
+MiiNotAvailable|Hiç {r}Mii karakteri{/} olmadığı\niçin {r}Konuk Mii{/} kullanılacak.\n{r}Mii Maker{/} ile yeni {r}Mii\nkarakterleri{/} yapabilirsin.
+MiiSelect|{r}StreetPass{/} için kullanmak\nistediğin {r}Mii'yi {/}seç.
